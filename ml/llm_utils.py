@@ -19,6 +19,13 @@ import os
 from dataclasses import dataclass
 from typing import Any, Dict, Optional
 
+from dotenv import load_dotenv  # type: ignore[import]
+
+# Load environment variables from a local .env file if present so that
+# OPENAI_API_KEY and related settings can be configured without having
+# to export them in the shell for every run.
+load_dotenv()
+
 
 class LLMNotConfiguredError(RuntimeError):
     """Raised when LLM usage is requested but not configured."""
@@ -32,7 +39,7 @@ class LLMConfig:
 
 def _load_config(
     model_env: str = "OPENAI_MODEL",
-    default_model: str = "gpt-4o-mini",
+    default_model: str = "gpt-5-mini",
     api_key_env: str = "OPENAI_API_KEY",
 ) -> Optional[LLMConfig]:
     api_key = os.getenv(api_key_env)
@@ -47,12 +54,19 @@ def is_configured() -> bool:
     return _load_config() is not None
 
 
+_CLIENT = None  # cached OpenAI client instance
+
+
 def _get_openai_client(config: LLMConfig):
     """
     Import and construct an OpenAI client.
 
     Kept lazy to avoid hard dependency when users do not need LLM features.
     """
+    global _CLIENT
+    if _CLIENT is not None:
+        return _CLIENT
+
     try:
         from openai import OpenAI  # type: ignore[import]
     except ImportError as exc:  # pragma: no cover - optional dependency
@@ -61,7 +75,8 @@ def _get_openai_client(config: LLMConfig):
             "Install with: pip install openai"
         ) from exc
 
-    return OpenAI(api_key=config.api_key)
+    _CLIENT = OpenAI(api_key=config.api_key)
+    return _CLIENT
 
 
 def call_json_llm(
@@ -105,5 +120,3 @@ def call_json_llm(
 def summarize_exception(exc: Exception) -> str:
     """Return a short, user-facing description of an exception."""
     return f"{exc.__class__.__name__}: {exc}"
-
-

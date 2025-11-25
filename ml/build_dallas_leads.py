@@ -139,6 +139,16 @@ def main() -> None:
         )
         props.loc[missing_city, "city"] = props.loc[missing_city, "situs_city"]
 
+    # Fallback: if address is still missing but normalized_address exists,
+    # use normalized_address so we at least have a human-usable address
+    # even when DCAD has not been ingested.
+    if "address" in props.columns and "normalized_address" in props.columns:
+        addr_series = props["address"]
+        missing_addr = addr_series.isna() | (addr_series.astype(str).str.strip() == "") | (
+            addr_series.astype(str).str.lower() == "nan"
+        )
+        props.loc[missing_addr, "address"] = props.loc[missing_addr, "normalized_address"]
+
     props["roof_age"] = pd.to_numeric(props.get("roof_age"), errors="coerce")
     props["roof_risk_score"] = pd.to_numeric(props.get("roof_risk_score"), errors="coerce")
     props["expected_roof_job_value"] = pd.to_numeric(props.get("expected_roof_job_value"), errors="coerce")

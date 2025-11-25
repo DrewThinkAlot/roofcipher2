@@ -47,7 +47,14 @@ def run_step(script: Path, args: Iterable[str], name: str) -> None:
 
 
 def main() -> None:
-    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s %(levelname)s %(name)s %(message)s",
+        handlers=[
+            logging.StreamHandler(),
+            logging.FileHandler("pipeline_dallas.log", mode="a", encoding="utf-8"),
+        ],
+    )
 
     parser = argparse.ArgumentParser(description="Orchestrate the Dallas ML lead pipeline.")
     parser.add_argument("--db", dest="db_path", default=DEFAULT_DB_PATH, help="Path to DuckDB file.")

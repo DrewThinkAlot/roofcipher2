@@ -12,6 +12,7 @@ Workflow:
 
 from __future__ import annotations
 
+import logging
 import os
 from dotenv import load_dotenv
 
@@ -23,6 +24,8 @@ from typing import List, Optional, Sequence
 
 import pandas as pd
 from sodapy import Socrata
+
+from ml.common import normalize_address as normalize_address_ml
 
 try:
     import duckdb  # type: ignore[import]
@@ -90,6 +93,18 @@ NEW_END_YEAR = 2025
 OUTPUT_TABLE = "warranty_leads.csv"
 
 
+def normalize_address_key(raw: str) -> str:
+    """
+    Create a normalized address key for comparing addresses across
+    permits and time windows.
+
+    This delegates to the shared ml.common.normalize_address helper so
+    that all Dallas/Orlando pipelines use the same normalization logic
+    for joins and survival checks.
+    """
+    return normalize_address_ml(str(raw)) if raw is not None else ""
+
+
 def get_client(app_token: Optional[str] = None, city: str = DEFAULT_CITY) -> Socrata:
     """
     Build a Socrata client. Provide SOCRATA_APP_TOKEN in the environment
@@ -141,11 +156,13 @@ def normalize_raw_permits(df: pd.DataFrame, city: str) -> pd.DataFrame:
 
     if city == "orlando":
         # Orlando dataset already uses the target column names; just ensure
-        # the same cleanup that the original pipeline performed.
+        # the same cleanup that the original pipeline performed, plus an
+        # address_key suitable for comparisons.
         if "processed_date" in df.columns:
             df["processed_date"] = pd.to_datetime(df["processed_date"], errors="coerce")
         if "permit_address" in df.columns:
             df["permit_address"] = df["permit_address"].astype(str).str.upper().str.strip()
+            df["address_key"] = df["permit_address"].apply(normalize_address_key)
         return df
 
     if city == "dallas":
@@ -183,6 +200,7 @@ def normalize_raw_permits(df: pd.DataFrame, city: str) -> pd.DataFrame:
             df["processed_date"] = pd.to_datetime(df["processed_date"], errors="coerce")
         if "permit_address" in df.columns:
             df["permit_address"] = df["permit_address"].astype(str).str.upper().str.strip()
+            df["address_key"] = df["permit_address"].apply(normalize_address_key)
 
         return df
 
@@ -546,17 +564,25 @@ def find_addresses_with_new_roof(
     if old_permits.empty or "permit_address" not in old_permits.columns:
         return set()
 
-    addresses = (
-        old_permits["permit_address"]
+    # Build a normalized key set for the historical addresses we care about.
+    key_col = "address_key" if "address_key" in old_permits.columns else "permit_address"
+    old_keys = (
+        old_permits[key_col]
         .dropna()
         .astype(str)
-        .str.upper()
-        .str.strip()
+        .map(normalize_address_key)
         .unique()
         .tolist()
     )
-    if not addresses:
+    old_key_set: set[str] = {k for k in old_keys if k}
+    if not old_key_set:
         return set()
+
+    logging.info(
+        "Checking %d historical address keys for newer roof permits in %s",
+        len(old_key_set),
+        city,
+    )
 
     date_start = f"{NEW_START_YEAR}-01-01T00:00:00"
     date_end = f"{NEW_END_YEAR}-12-31T23:59:59"
@@ -580,42 +606,44 @@ def find_addresses_with_new_roof(
         text_bits.append(f'upper({field}) like "%ROOF REPLACEMENT%"')
     roof_clause = " OR ".join(text_bits) if text_bits else 'upper(worktype) = "ROOF"'
 
+    # Track normalized address keys so minor formatting differences
+    # (e.g., "ST" vs "STREET") do not cause false survival.
     found: set[str] = set()
-    batch_size = 40
+    limit = 10000
     dataset_ids = get_city_dataset_ids(city)
+
     for dataset_id in dataset_ids:
-        for i in range(0, len(addresses), batch_size):
-            batch_addrs = addresses[i : i + batch_size]
-            safe_addrs = []
-            for a in batch_addrs:
-                a_safe = a.replace("'", "''")
-                safe_addrs.append(f"'{a_safe}'")
-            addr_list = ",".join(safe_addrs)
+        offset = 0
+        while True:
             if city == "dallas":
-                # issued_date is text; apply roof + address filter in Socrata,
-                # then filter by date locally.
-                where = f"({roof_clause}) AND {address_field} in ({addr_list})"
+                # Date is text; fetch all likely roof permits and filter by date locally.
+                where = f"({roof_clause})"
                 rows = client.get(
                     dataset_id,
                     where=where,
                     select=f"{address_field},{date_field}",
-                    limit=5000,
+                    limit=limit,
+                    offset=offset,
                 )
             else:
                 where = (
                     f"{date_field} between '{date_start}' and '{date_end}'"
                     f" AND ({roof_clause})"
-                    f" AND {address_field} in ({addr_list})"
                 )
                 rows = client.get(
                     dataset_id,
                     where=where,
                     select=address_field,
-                    limit=5000,
+                    limit=limit,
+                    offset=offset,
                 )
+
+            if not rows:
+                break
+
             for r in rows:
-                addr = str(r.get(address_field, "")).upper().strip()
-                if not addr:
+                addr_raw = str(r.get(address_field, "")).upper().strip()
+                if not addr_raw:
                     continue
                 if city == "dallas":
                     ts = r.get(date_field)
@@ -626,8 +654,13 @@ def find_addresses_with_new_roof(
                         f"{NEW_END_YEAR}-12-31"
                     ):
                         continue
-                found.add(addr)
+                addr_key = normalize_address_key(addr_raw)
+                if addr_key and addr_key in old_key_set:
+                    found.add(addr_key)
 
+            offset += limit
+
+    logging.info("Found %d address keys with newer roof permits in %s", len(found), city)
     return found
 
 
@@ -772,11 +805,12 @@ def find_expiring_assets(city: str = DEFAULT_CITY, app_token: Optional[str] = No
         old_permits = old_permits.iloc[0:0]
 
     if old_permits.empty:
-        print("No historical commercial roof permits found for the specified window.")
+        logging.info("No historical commercial roof permits found for city=%s in configured window.", city)
         return old_permits
 
     new_addresses = find_addresses_with_new_roof(old_permits, roof_fields, city, client)
-    survivors = old_permits[~old_permits["permit_address"].isin(new_addresses)].copy()
+    key_col = "address_key" if "address_key" in old_permits.columns else "permit_address"
+    survivors = old_permits[~old_permits[key_col].isin(new_addresses)].copy()
 
     survivors["built_year"] = survivors["processed_date"].dt.year
 
@@ -906,6 +940,15 @@ def write_leads_to_duckdb(leads: pd.DataFrame, db_path: str, table: str = "warra
 
 
 def main(argv: Optional[Sequence[str]] = None) -> None:
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s %(levelname)s %(name)s %(message)s",
+        handlers=[
+            logging.StreamHandler(),
+            logging.FileHandler("warranty_hunter.log", mode="a", encoding="utf-8"),
+        ],
+    )
+
     parser = argparse.ArgumentParser(
         description=(
             "Identify commercial roofs nearing warranty end-of-life "
@@ -941,17 +984,18 @@ def main(argv: Optional[Sequence[str]] = None) -> None:
 
     leads = find_expiring_assets(city=args.city, app_token=args.token)
     if leads.empty:
-        print("No expiring assets identified.")
+        logging.info("No expiring assets identified for city=%s.", args.city)
         return
 
     leads.to_csv(OUTPUT_TABLE, index=False)
-    print(f"Saved {len(leads)} expiring assets to {OUTPUT_TABLE}")
+    logging.info("Saved %d expiring assets to %s.", len(leads), OUTPUT_TABLE)
 
     if args.duckdb_path:
         write_leads_to_duckdb(leads, args.duckdb_path)
-        print(
-            f"Wrote {len(leads)} expiring assets into DuckDB database "
-            f"'{args.duckdb_path}' (table: warranty_leads)."
+        logging.info(
+            "Wrote %d expiring assets into DuckDB database '%s' (table: warranty_leads).",
+            len(leads),
+            args.duckdb_path,
         )
 
 

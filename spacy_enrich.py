@@ -23,7 +23,9 @@ Typical workflow:
 from __future__ import annotations
 
 import argparse
+import json
 import os
+from pathlib import Path
 from typing import Optional, Tuple
 
 from dotenv import load_dotenv
@@ -51,12 +53,78 @@ ROLE_PRIORITY = {
     "Other / Unknown": 1,
 }
 
+# Persistent cache for LLM-based role classification.
+# The cache is stored as JSON on disk so repeat runs do not re-classify
+# the same titles.
+ROLE_CACHE_VERSION = 1
+ROLE_CACHE_PATH = Path(os.getenv("ROLE_CACHE_PATH", "data/role_cache.json"))
 _ROLE_CACHE: dict[str, str] = {}
+
+
+def _load_role_cache() -> None:
+    """
+    Load cached role classifications from disk into _ROLE_CACHE.
+
+    The on-disk format is a small JSON document:
+    {
+        "version": 1,
+        "entries": {
+            "Director of Facilities": "Facilities / Operations",
+            ...
+        }
+    }
+    """
+    global _ROLE_CACHE
+
+    try:
+        if not ROLE_CACHE_PATH.exists():
+            return
+        with ROLE_CACHE_PATH.open("r", encoding="utf-8") as f:
+            payload = json.load(f)
+    except Exception:
+        # If anything goes wrong (corrupt JSON, permissions, etc.),
+        # start with an empty cache rather than failing the script.
+        _ROLE_CACHE = {}
+        return
+
+    version = payload.get("version")
+    if version != ROLE_CACHE_VERSION:
+        # Ignore mismatched versions; start fresh.
+        _ROLE_CACHE = {}
+        return
+
+    entries = payload.get("entries") or {}
+    if isinstance(entries, dict):
+        # Ensure all keys and values are strings
+        _ROLE_CACHE = {str(k): str(v) for k, v in entries.items()}
+    else:
+        _ROLE_CACHE = {}
+
+
+def _save_role_cache() -> None:
+    """
+    Persist the in-memory _ROLE_CACHE to disk.
+    """
+    try:
+        ROLE_CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
+        payload = {
+            "version": ROLE_CACHE_VERSION,
+            "entries": _ROLE_CACHE,
+        }
+        with ROLE_CACHE_PATH.open("w", encoding="utf-8") as f:
+            json.dump(payload, f, ensure_ascii=False, indent=2)
+    except Exception:
+        # Caching should never break the main pipeline; ignore failures.
+        return
+
+
+# Load any existing cache at import time so classify_role_llm can use it.
+_load_role_cache()
 
 
 def classify_role_llm(title: str) -> Optional[str]:
     """
-    Optional LLM-based role classification using OpenAI's gpt-4o-mini.
+    Optional LLM-based role classification using OpenAI's gpt-5-mini.
     Falls back to None if OpenAI is not available or any error occurs.
 
     The API key must be provided via the OPENAI_API_KEY environment
@@ -91,7 +159,7 @@ def classify_role_llm(title: str) -> Optional[str]:
 
     try:
         resp = client.chat.completions.create(
-            model="gpt-4o-mini",
+            model="gpt-5-mini",
             messages=[
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": user_prompt},
@@ -115,6 +183,7 @@ def classify_role_llm(title: str) -> Optional[str]:
         result = "Other / Unknown"
 
     _ROLE_CACHE[title] = result
+    _save_role_cache()
     return result
 
 
