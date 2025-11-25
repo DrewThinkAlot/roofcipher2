@@ -1,0 +1,16 @@
+period,num_roof_permits,avg_valuation,granularity
+2011,2109,,year
+2012,6591,,year
+2013,1659,0.0,year
+2011Q1,100,,quarter
+2011Q2,321,,quarter
+2011Q3,667,,quarter
+2011Q4,1021,,quarter
+2012Q1,586,,quarter
+2012Q2,825,,quarter
+2012Q3,3674,,quarter
+2012Q4,1506,,quarter
+2013Q1,653,0.0,quarter
+2013Q2,471,0.0,quarter
+2013Q3,271,,quarter
+2013Q4,264,,quarter

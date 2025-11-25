@@ -1,0 +1,13 @@
+pandas
+sodapy
+duckdb
+scrapy
+scrapy-playwright
+playwright
+spacy
+openai
+scikit-learn
+joblib
+numpy
+pytest
+python-dotenv

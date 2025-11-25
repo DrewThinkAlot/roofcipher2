@@ -1,0 +1,21 @@
+topic_id,top_terms,label
+0,"alteration, building, bu, commercial, fe, fence, reconstruction, renovation, ew, electrical, barricade, ba",electrical / lighting
+1,"renovation, bu, commercial, building, fe, fence, reconstruction, electrical, ew, barricade, ba, alteration",electrical / lighting
+2,"renovation, bu, commercial, reconstruction, fe, fence, electrical, ew, building, barricade, ba, alteration",electrical / lighting
+3,"barricade, ba, alteration, commercial, fe, fence, reconstruction, renovation, building, electrical, ew, bu",electrical / lighting
+4,"building, renovation, commercial, reconstruction, fe, fence, electrical, ew, bu, barricade, ba, alteration",electrical / lighting
+5,"bu, commercial, building, renovation, fe, fence, reconstruction, electrical, ew, barricade, ba, alteration",electrical / lighting
+6,"reconstruction, bu, commercial, building, fe, fence, renovation, electrical, ew, barricade, ba, alteration",electrical / lighting
+7,"alteration, fe, commercial, fence, renovation, reconstruction, electrical, ew, building, bu, barricade, ba",electrical / lighting
+8,"reconstruction, building, commercial, bu, fe, fence, renovation, electrical, ew, barricade, ba, alteration",electrical / lighting
+9,"fence, fe, alteration, commercial, renovation, reconstruction, electrical, ew, building, bu, barricade, ba",electrical / lighting
+10,"alteration, commercial, building, bu, fe, fence, reconstruction, renovation, ew, electrical, barricade, ba",electrical / lighting
+11,"fe, fence, alteration, commercial, renovation, reconstruction, electrical, ew, building, bu, barricade, ba",electrical / lighting
+12,"renovation, bu, commercial, building, fe, fence, reconstruction, electrical, ew, barricade, ba, alteration",electrical / lighting
+13,"building, bu, commercial, renovation, fe, fence, reconstruction, electrical, ew, barricade, ba, alteration",electrical / lighting
+14,"renovation, commercial, bu, reconstruction, fe, fence, electrical, ew, building, barricade, ba, alteration",electrical / lighting
+15,"fence, fe, commercial, reconstruction, renovation, ew, electrical, building, bu, barricade, ba, alteration",electrical / lighting
+16,"ew, electrical, alteration, commercial, fe, fence, reconstruction, renovation, building, bu, barricade, ba",electrical / lighting
+17,"commercial, alteration, bu, building, fe, fence, reconstruction, renovation, ew, electrical, barricade, ba",electrical / lighting
+18,"bu, building, commercial, renovation, fe, fence, reconstruction, electrical, ew, barricade, ba, alteration",electrical / lighting
+19,"electrical, ew, commercial, alteration, fe, fence, reconstruction, renovation, building, bu, barricade, ba",electrical / lighting

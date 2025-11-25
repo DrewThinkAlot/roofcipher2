@@ -1,0 +1,51 @@
+address,city,state,built_year,roof_age,job_size,urgency,lead_score,owner_name,owner_category,owner_group_key,owner_group_size,num_properties,max_roof_age,lead_score_max,primary_contact_name,primary_contact_title,primary_contact_email,primary_contact_phone,is_target_contact,contact_linkedin,domain
+2251 Mercy Dr,Orlando,FL,2005,20,LARGE,HIGH,5,"ORLANDO SUNCOAST LLP, ROFFEY ALICE J TR 2/3 INT &AMP;",Individual / Local Owner,ORLANDO SUNCOAST LLP ROFFEY ALICE J TR 2 3 INT AMP,1,1,20,5,,,,,No,,stca.biz
+3951   Centerport St,Orlando,FL,2005,20,XL,HIGH,5,CITY OF ORLANDO/GOAA,Government / Public,CITY OF ORLANDO GOAA,15,15,22,5,,,,,No,,flymco.com
+9250   Airport Bv E,Orlando,FL,2003,22,SMALL,CRITICAL,4,CITY OF ORLANDO/GOAA,Government / Public,CITY OF ORLANDO GOAA,15,15,22,5,,,,,No,,flymco.com
+3505 E Colonial Dr,Orlando,FL,2003,22,SMALL,CRITICAL,4,M M M LAKEWOOD LTD,Individual / Local Owner,M M M LAKEWOOD LTD,1,1,22,4,,,,,No,,sunbiz.org
+5876 Precision Dr,Orlando,FL,2005,20,MEDIUM,HIGH,3,FERNANDEZ FRANK TR 1/2 INT &AMP;,Individual / Local Owner,FERNANDEZ FRANK TR 1 2 INT AMP,1,1,20,3,,,,,No,,nih.gov
+9300   Airport Bv E,Orlando,FL,2004,21,SMALL,HIGH,3,CITY OF ORLANDO/GOAA,Government / Public,CITY OF ORLANDO GOAA,15,15,22,5,,,,,No,,flymco.com
+2444 Tradeport Dr,Orlando,FL,2004,21,SMALL,HIGH,3,MCLANE FOODSERVICE INC,Commercial Investor / LLC,MCLANE FOODSERVICE,1,1,21,3,,,,,No,,mclaneco.com
+1488 Mercy Dr,Orlando,FL,2004,21,SMALL,HIGH,3,ORLANDO HOUSING INVESTORS,Commercial Investor / LLC,ORLANDO HOUSING INVESTORS,1,1,21,3,,,,,No,,dlpcapital.com
+500 W Livingston St,Orlando,FL,2004,21,SMALL,HIGH,3,CITY OF ORLANDO,Government / Public,CITY OF ORLANDO,8,8,21,3,,,,,No,,orlando.gov
+600 W Amelia St,Orlando,FL,2005,20,SMALL,HIGH,3,CITY OF ORLANDO,Government / Public,CITY OF ORLANDO,8,8,21,3,,,,,No,,orlando.gov
+2251 Mercy Dr,Orlando,FL,2006,19,MEDIUM,HIGH,3,ROFFEY ALICE J TR 2/3 INT &AMP;,Individual / Local Owner,ROFFEY ALICE J TR 2 3 INT AMP,1,1,19,3,,,,,No,,nih.gov
+9250   Airport Bv,Orlando,FL,2005,20,SMALL,HIGH,3,CITY OF ORLANDO/GOAA,Government / Public,CITY OF ORLANDO GOAA,15,15,22,5,,,,,No,,flymco.com
+9300   Airport Bv E,Orlando,FL,2005,20,SMALL,HIGH,3,CITY OF ORLANDO/GOAA,Government / Public,CITY OF ORLANDO GOAA,15,15,22,5,,,,,No,,flymco.com
+4126 Yellow Pine Ln,Orlando,FL,2005,20,SMALL,HIGH,3,APONTE DELIA,Individual / Local Owner,APONTE DELIA,1,1,20,3,,,,,Yes,https://www.linkedin.com/in/carolyn-jasper-92457551,nyc.gov
+9250   Airport Bv,Orlando,FL,2005,20,SMALL,HIGH,3,CITY OF ORLANDO/GOAA,Government / Public,CITY OF ORLANDO GOAA,15,15,22,5,,,,,No,,flymco.com
+1   Airport Bv,Orlando,FL,2005,20,SMALL,HIGH,3,CITY OF ORLANDO/GOAA,Government / Public,CITY OF ORLANDO GOAA,15,15,22,5,,,,,No,,flymco.com
+1   Airport Bv,Orlando,FL,2005,20,SMALL,HIGH,3,CITY OF ORLANDO/GOAA,Government / Public,CITY OF ORLANDO GOAA,15,15,22,5,,,,,No,,flymco.com
+5400   Touchstone Dr,Orlando,FL,2005,20,SMALL,HIGH,3,LID ASSOCIATES LTD,Individual / Local Owner,LID ASSOCIATES LTD,1,1,20,3,,,,,No,,lidtax.com
+5425 S Semoran Blvd,Orlando,FL,2005,20,SMALL,HIGH,3,HOFFNER CENTER LLC,Commercial Investor / LLC,HOFFNER CENTER,1,1,20,3,,,,,No,,sunbiz.org
+2800 Silver Star Rd,Orlando,FL,2006,19,SMALL,HIGH,3,FRITO-LAY INC,Commercial Investor / LLC,FRITO LAY,2,2,22,3,,,,,No,,fritolay.com
+4550 S Kirkman Rd,Orlando,FL,2006,19,SMALL,HIGH,3,KIRKMAN CENTER LTD,Individual / Local Owner,KIRKMAN CENTER LTD,1,1,19,3,,,,,No,,sunbiz.org
+9250   Airport Bv E,Orlando,FL,2006,19,SMALL,HIGH,3,CITY OF ORLANDO/GOAA,Government / Public,CITY OF ORLANDO GOAA,15,15,22,5,,,,,No,,flymco.com
+1   Airport Bv,Orlando,FL,2006,19,SMALL,HIGH,3,CITY OF ORLANDO/GOAA,Government / Public,CITY OF ORLANDO GOAA,15,15,22,5,,,,,No,,flymco.com
+425 N Orange Ave,Orlando,FL,2007,18,SMALL,HIGH,3,ORANGE COUNTY BCC,Government / Public,ORANGE COUNTY BCC,2,2,18,3,,,,,No,,orangecountyfl.net
+10425 S Orange Ave,Orlando,FL,2003,22,SMALL,CRITICAL,3,GOYA FOODS INC,Commercial Investor / LLC,GOYA FOODS,1,1,22,3,,,,,No,,goya.com
+5730 S Semoran Blvd,Orlando,FL,2003,22,SMALL,CRITICAL,3,OABC LTD,Individual / Local Owner,OABC LTD,1,1,22,3,,,,,No,,sunbiz.org
+7500 Municipal Dr,Orlando,FL,2003,22,SMALL,CRITICAL,3,SAND LAKE WEST BUSINESS PARK INC,Commercial Investor / LLC,SAND LAKE WEST BUSINESS PARK,8,8,22,3,Jana M. Whitaker,Director of Property Management,jana.whitaker@foundrycommercial.com,,Yes,https://www.linkedin.com/in/janadolder,foundrycommercial.com
+2800 Silver Star Rd,Orlando,FL,2003,22,SMALL,CRITICAL,3,FRITO-LAY INC,Commercial Investor / LLC,FRITO LAY,2,2,22,3,,,,,No,,fritolay.com
+3915 Neptune Dr,Orlando,FL,2003,22,SMALL,CRITICAL,3,TARPLEY MARY J TR,Individual / Local Owner,TARPLEY MARY J TR,1,1,22,3,,,,,No,,nih.gov
+4611 Lenmore St,Orlando,FL,2003,22,SMALL,CRITICAL,3,FEEHRER MAX R &AMP;,Individual / Local Owner,FEEHRER MAX R AMP,1,1,22,3,,,,,No,,maxwellshouseofmusic.com
+3005   Eunice Av,Orlando,FL,2004,21,SMALL,HIGH,2,FLORIDA COCA-COLA BOTTLING CO,Individual / Local Owner,FLORIDA COCA COLA BOTTLING,1,1,21,2,,,,,No,,cokeflorida.com
+1000 Legion Pl,Orlando,FL,2004,21,SMALL,HIGH,2,FBEC-GATEWAY CENTER L P,Individual / Local Owner,FBEC GATEWAY CENTER L P,1,1,21,2,,,,,No,,buzzfile.com
+4595 Parkbreeze Ct,Orlando,FL,2004,21,SMALL,HIGH,2,DR PHILLIPS INC,Commercial Investor / LLC,DR PHILLIPS,2,2,21,2,,,,,No,,drphillips.org
+5175 Cinderlane Pkwy,Orlando,FL,2004,21,SMALL,HIGH,2,CAMDEN OPERATING L P,Individual / Local Owner,CAMDEN OPERATING L P,1,1,21,2,Beth Rapp,Director- Property Tax,erapp@camdenliving.com,,Yes,https://www.linkedin.com/in/beth-rapp-2896732,camdenliving.com
+800 N Magnolia Ave,Orlando,FL,2004,21,SMALL,HIGH,2,MAGNOLIA ASSOCIATES LTD,Individual / Local Owner,MAGNOLIA ASSOCIATES LTD,1,1,21,2,,,,,No,,company-information.service.gov.uk
+3206 E Colonial Dr,Orlando,FL,2004,21,SMALL,HIGH,2,CITY OF ORLANDO/GOAA,Government / Public,CITY OF ORLANDO GOAA,15,15,22,5,,,,,No,,flymco.com
+5401 S Kirkman Rd,Orlando,FL,2004,21,SMALL,HIGH,2,W9/LWS REAL ESTATE L P,Individual / Local Owner,W9 LWS REAL ESTATE L P,1,1,21,2,,,,,No,,irs.gov
+151 E Washington St,Orlando,FL,2004,21,SMALL,HIGH,2,LAGF ASSOCIATES FL LLC,Commercial Investor / LLC,LAGF ASSOCIATES FL,1,1,21,2,,,,,No,,sunbiz.org
+4209 E Michigan St,Orlando,FL,2004,21,SMALL,HIGH,2,WINEWOOD APARTMENTS LTD,Individual / Local Owner,WINEWOOD APARTMENTS LTD,1,1,21,2,,,,,No,,sunbiz.org
+6015 Amberly Ct,Orlando,FL,2004,21,SMALL,HIGH,2,BALLARD DENNIS F &AMP;,Individual / Local Owner,BALLARD DENNIS F AMP,1,1,21,2,,,,,No,,imdb.com
+1900 W New Hampshire St,Orlando,FL,2004,21,SMALL,HIGH,2,P &AMP; D PROPERTIES OF ORLANDO INC,Commercial Investor / LLC,P AMP D PROPERTIES OF ORLANDO,1,1,21,2,,,,,No,,fandom.com
+9653 Tradeport Dr,Orlando,FL,2004,21,SMALL,HIGH,2,CITY OF ORLANDO/GOAA,Government / Public,CITY OF ORLANDO GOAA,15,15,22,5,,,,,No,,flymco.com
+5900 Bent Pine Dr,Orlando,FL,2004,21,SMALL,HIGH,2,UNITED DOMINION REALTY TRUST INC,Institutional / Fund Owner,UNITED DOMINION REALTY TRUST,1,1,21,2,"Kari Flauding, CPA",Sr. Director - Property and Transaction Accounting,kflauding@udr.com,,Yes,https://www.linkedin.com/in/kari-flauding-cpa-50209312,udr.com
+7101 T P C Dr,Orlando,FL,2004,21,SMALL,HIGH,2,WEEKS REALTY L P,Commercial Investor / LLC,WEEKS REALTY L P,1,1,21,2,,,,,No,,realtor.com
+1000 Mid Florida Dr,Orlando,FL,2004,21,SMALL,HIGH,2,BECKNELL ORLANDO LLC,Commercial Investor / LLC,BECKNELL ORLANDO,1,1,21,2,,,,,No,,becknellindustrial.com
+2000 E Landstreet Rd,Orlando,FL,2004,21,SMALL,HIGH,2,CABOT INDUSTRIAL VENTURE A LLC,Commercial Investor / LLC,CABOT INDUSTRIAL VENTURE A,1,1,21,2,Candace Tower,"Director, Property Accounting Controller",ctower@cabotprop.com,,Yes,https://www.linkedin.com/in/candace-tower-543b9737,cabotprop.com
+11000 Palmbay Dr,Orlando,FL,2004,21,SMALL,HIGH,2,PALMBAY CENTER @ AIPO INC,Commercial Investor / LLC,PALMBAY CENTER AIPO,1,1,21,2,,,,,No,,sunbiz.org
+5900 Oleander Dr,Orlando,FL,2005,20,SMALL,HIGH,2,DIOCESE OF ORLANDO,Individual / Local Owner,DIOCESE OF ORLANDO,4,4,20,2,,,,,No,,orlandodiocese.org
+6100 Sunnyvale Dr,Orlando,FL,2005,20,SMALL,HIGH,2,VENTURA VILLAGE,Individual / Local Owner,VENTURA VILLAGE,1,1,20,2,,,,,No,,venturavillage.org
+5497 Timberleaf Blvd,Orlando,FL,2005,20,SMALL,HIGH,2,LANDINGS AT TIMBERLEAF L P,Individual / Local Owner,LANDINGS AT TIMBERLEAF L P,1,1,20,2,,,,,No,,timberleaforlando.com

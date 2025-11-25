@@ -1,0 +1,2972 @@
+﻿{
+  "id" : "ryhf-m453",
+  "name" : "Permit Applications",
+  "assetType" : "dataset",
+  "averageRating" : 0,
+  "category" : "Permitting",
+  "createdAt" : 1557861653,
+  "description" : "Permit Applications received and processed into the economic development information system. Applications are updated daily.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 30422,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 40255740,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1702060063,
+  "publicationGroup" : 16197859,
+  "publicationStage" : "published",
+  "rowIdentifierColumnId" : 586427431,
+  "rowsUpdatedAt" : 1763583338,
+  "rowsUpdatedBy" : "d9ew-bff4",
+  "tableId" : 19391935,
+  "totalTimesRated" : 0,
+  "viewCount" : 46806,
+  "viewLastModified" : 1702935667,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1557923986,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 5982698,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1557923986,
+    "targetAudience" : "public",
+    "workflowId" : 1893,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1557923986,
+      "failureCount" : 0,
+      "startedAt" : 1557923986,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "m9hk-3pnj",
+      "displayName" : "Matt Broffman"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 586427431,
+    "name" : "Permit Number",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "permit_number",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 80924263,
+    "cachedContents" : {
+      "non_null" : "1080957",
+      "largest" : "TIF2025-99-1",
+      "null" : "0",
+      "top" : [ {
+        "item" : "ABL100",
+        "count" : "1"
+      }, {
+        "item" : "ABL1000",
+        "count" : "1"
+      }, {
+        "item" : "ABL1001",
+        "count" : "1"
+      }, {
+        "item" : "ABL1002",
+        "count" : "1"
+      }, {
+        "item" : "ABL1003",
+        "count" : "1"
+      }, {
+        "item" : "ABL1004",
+        "count" : "1"
+      }, {
+        "item" : "ABL1005",
+        "count" : "1"
+      }, {
+        "item" : "ABL1006",
+        "count" : "1"
+      }, {
+        "item" : "ABL1007",
+        "count" : "1"
+      }, {
+        "item" : "ABL1008",
+        "count" : "1"
+      }, {
+        "item" : "ABL1009",
+        "count" : "1"
+      }, {
+        "item" : "ABL101",
+        "count" : "1"
+      }, {
+        "item" : "ABL1010",
+        "count" : "1"
+      }, {
+        "item" : "ABL1011",
+        "count" : "1"
+      }, {
+        "item" : "ABL1012",
+        "count" : "1"
+      }, {
+        "item" : "ABL1013",
+        "count" : "1"
+      }, {
+        "item" : "ABL1014",
+        "count" : "1"
+      }, {
+        "item" : "ABL1015",
+        "count" : "1"
+      }, {
+        "item" : "ABL1016",
+        "count" : "1"
+      }, {
+        "item" : "ABL10",
+        "count" : "1"
+      } ],
+      "smallest" : "ABL10",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : { }
+  }, {
+    "id" : 586427432,
+    "name" : "Application Type",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "application_type",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 80924265,
+    "cachedContents" : {
+      "non_null" : "1080957",
+      "largest" : "Transportation Impact Fees",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Building Permit",
+        "count" : "332642"
+      }, {
+        "item" : "Electrical",
+        "count" : "205954"
+      }, {
+        "item" : "Plumbing",
+        "count" : "118474"
+      }, {
+        "item" : "History",
+        "count" : "111191"
+      }, {
+        "item" : "Mechanical Permit",
+        "count" : "106583"
+      }, {
+        "item" : "Engineering",
+        "count" : "66849"
+      }, {
+        "item" : "Fire Permit",
+        "count" : "53227"
+      }, {
+        "item" : "Sewer Benefit Fees",
+        "count" : "42871"
+      }, {
+        "item" : "GAS",
+        "count" : "13438"
+      }, {
+        "item" : "School Impact Fees",
+        "count" : "5775"
+      }, {
+        "item" : "Demolition Permit",
+        "count" : "5701"
+      }, {
+        "item" : "Alcohol Beverage License",
+        "count" : "4925"
+      }, {
+        "item" : "Transportation Impact Fees",
+        "count" : "3769"
+      }, {
+        "item" : "Concurrency Case",
+        "count" : "3290"
+      }, {
+        "item" : "Parks Impact Fees",
+        "count" : "3266"
+      }, {
+        "item" : "FloodPlain",
+        "count" : "2229"
+      }, {
+        "item" : "Permitting Meeting",
+        "count" : "544"
+      }, {
+        "item" : "Low Voltage Stickers",
+        "count" : "99"
+      }, {
+        "item" : "Move Permit",
+        "count" : "97"
+      }, {
+        "item" : "Sales",
+        "count" : "25"
+      } ],
+      "smallest" : "Alcohol Beverage License",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : { }
+  }, {
+    "id" : 586427433,
+    "name" : "Parcel Number",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "parcel_number",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 80924860,
+    "cachedContents" : {
+      "non_null" : "1075844",
+      "largest" : "322406150001000",
+      "null" : "5113",
+      "top" : [ {
+        "item" : "312130317400021",
+        "count" : "86612"
+      }, {
+        "item" : "282313883300120",
+        "count" : "6412"
+      }, {
+        "item" : "292213278001000",
+        "count" : "4754"
+      }, {
+        "item" : "302403000000002",
+        "count" : "4522"
+      }, {
+        "item" : "292317546500010",
+        "count" : "4160"
+      }, {
+        "item" : "292319276200010",
+        "count" : "2885"
+      }, {
+        "item" : "282324898100010",
+        "count" : "2681"
+      }, {
+        "item" : "292225814600021",
+        "count" : "2071"
+      }, {
+        "item" : "292235156003100",
+        "count" : "2021"
+      }, {
+        "item" : "292319284100010",
+        "count" : "1891"
+      }, {
+        "item" : "302220639100010",
+        "count" : "1854"
+      }, {
+        "item" : "302230156100030",
+        "count" : "1642"
+      }, {
+        "item" : "292226002700020",
+        "count" : "1514"
+      }, {
+        "item" : "292226226300020",
+        "count" : "1506"
+      }, {
+        "item" : "292223564001001",
+        "count" : "1388"
+      }, {
+        "item" : "292220123000010",
+        "count" : "1356"
+      }, {
+        "item" : "302303584800010",
+        "count" : "1274"
+      }, {
+        "item" : "292226735222009",
+        "count" : "1260"
+      }, {
+        "item" : "292226735236013",
+        "count" : "1248"
+      }, {
+        "item" : "000000000000000",
+        "count" : "1191"
+      } ],
+      "smallest" : "000000000000000",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : { }
+  }, {
+    "id" : 586427434,
+    "name" : "Worktype",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "worktype",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 80924267,
+    "cachedContents" : {
+      "non_null" : "1080957",
+      "largest" : "Undergrnd",
+      "null" : "0",
+      "top" : [ {
+        "item" : "New",
+        "count" : "164268"
+      }, {
+        "item" : "Repair",
+        "count" : "133404"
+      }, {
+        "item" : "Alteration",
+        "count" : "106364"
+      }, {
+        "item" : "Roof",
+        "count" : "85034"
+      }, {
+        "item" : " ",
+        "count" : "60033"
+      }, {
+        "item" : "Alt",
+        "count" : "59620"
+      }, {
+        "item" : "Comm",
+        "count" : "53619"
+      }, {
+        "item" : "RESB",
+        "count" : "52752"
+      }, {
+        "item" : "LowVoltage",
+        "count" : "50955"
+      }, {
+        "item" : "Addition",
+        "count" : "35591"
+      }, {
+        "item" : "Fence",
+        "count" : "30858"
+      }, {
+        "item" : "FireSupp",
+        "count" : "28990"
+      }, {
+        "item" : "Irrigation",
+        "count" : "24562"
+      }, {
+        "item" : "SF",
+        "count" : "20832"
+      }, {
+        "item" : "FA",
+        "count" : "19655"
+      }, {
+        "item" : "Sign",
+        "count" : "17978"
+      }, {
+        "item" : "Pool",
+        "count" : "15373"
+      }, {
+        "item" : "SFR",
+        "count" : "11813"
+      }, {
+        "item" : "Other",
+        "count" : "10300"
+      }, {
+        "item" : "ELE",
+        "count" : "10126"
+      } ],
+      "smallest" : " ",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : { }
+  }, {
+    "id" : 586427435,
+    "name" : "Final Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "",
+    "fieldName" : "final_date",
+    "position" : 6,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 80924864,
+    "cachedContents" : {
+      "non_null" : "622572",
+      "largest" : "2230-03-13T00:00:00.000",
+      "null" : "458385",
+      "top" : [ {
+        "item" : "2024-08-27T00:00:00.000",
+        "count" : "9262"
+      }, {
+        "item" : "2024-08-28T00:00:00.000",
+        "count" : "4432"
+      }, {
+        "item" : "2002-07-13T00:00:00.000",
+        "count" : "1043"
+      }, {
+        "item" : "2018-04-23T00:00:00.000",
+        "count" : "583"
+      }, {
+        "item" : "2018-12-11T00:00:00.000",
+        "count" : "575"
+      }, {
+        "item" : "2019-12-10T00:00:00.000",
+        "count" : "546"
+      }, {
+        "item" : "2004-11-16T00:00:00.000",
+        "count" : "465"
+      }, {
+        "item" : "2018-12-10T00:00:00.000",
+        "count" : "446"
+      }, {
+        "item" : "2019-01-31T00:00:00.000",
+        "count" : "407"
+      }, {
+        "item" : "2018-04-19T00:00:00.000",
+        "count" : "403"
+      }, {
+        "item" : "2021-03-02T00:00:00.000",
+        "count" : "373"
+      }, {
+        "item" : "2023-11-16T00:00:00.000",
+        "count" : "281"
+      }, {
+        "item" : "2019-05-20T00:00:00.000",
+        "count" : "280"
+      }, {
+        "item" : "2000-12-21T00:00:00.000",
+        "count" : "274"
+      }, {
+        "item" : "2017-12-14T00:00:00.000",
+        "count" : "272"
+      }, {
+        "item" : "2018-04-20T00:00:00.000",
+        "count" : "259"
+      }, {
+        "item" : "2023-06-20T00:00:00.000",
+        "count" : "252"
+      }, {
+        "item" : "2023-12-22T00:00:00.000",
+        "count" : "250"
+      }, {
+        "item" : "2018-12-12T00:00:00.000",
+        "count" : "249"
+      }, {
+        "item" : "2018-05-14T00:00:00.000",
+        "count" : "248"
+      } ],
+      "smallest" : "1991-07-24T00:00:00.000",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "center"
+    }
+  }, {
+    "id" : 586427436,
+    "name" : "Temp COO Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "",
+    "fieldName" : "temp_coo_date",
+    "position" : 7,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 80924862,
+    "cachedContents" : {
+      "non_null" : "2204",
+      "largest" : "2025-11-18T00:00:00.000",
+      "null" : "1078753",
+      "top" : [ {
+        "item" : "2009-06-22T00:00:00.000",
+        "count" : "20"
+      }, {
+        "item" : "2024-07-15T00:00:00.000",
+        "count" : "17"
+      }, {
+        "item" : "2016-09-30T00:00:00.000",
+        "count" : "14"
+      }, {
+        "item" : "2022-09-23T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2009-06-01T00:00:00.000",
+        "count" : "10"
+      }, {
+        "item" : "2010-04-16T00:00:00.000",
+        "count" : "10"
+      }, {
+        "item" : "2020-12-14T00:00:00.000",
+        "count" : "8"
+      }, {
+        "item" : "2015-02-26T00:00:00.000",
+        "count" : "7"
+      }, {
+        "item" : "2004-12-29T00:00:00.000",
+        "count" : "7"
+      }, {
+        "item" : "2023-12-21T00:00:00.000",
+        "count" : "7"
+      }, {
+        "item" : "2025-08-05T00:00:00.000",
+        "count" : "6"
+      }, {
+        "item" : "2019-12-31T00:00:00.000",
+        "count" : "6"
+      }, {
+        "item" : "2019-06-14T00:00:00.000",
+        "count" : "6"
+      }, {
+        "item" : "2014-05-20T00:00:00.000",
+        "count" : "6"
+      }, {
+        "item" : "2019-08-01T00:00:00.000",
+        "count" : "6"
+      }, {
+        "item" : "2021-09-28T00:00:00.000",
+        "count" : "5"
+      }, {
+        "item" : "2017-09-29T00:00:00.000",
+        "count" : "5"
+      }, {
+        "item" : "2022-09-09T00:00:00.000",
+        "count" : "5"
+      }, {
+        "item" : "2016-12-21T00:00:00.000",
+        "count" : "5"
+      }, {
+        "item" : "2022-09-19T00:00:00.000",
+        "count" : "5"
+      } ],
+      "smallest" : "2001-01-25T00:00:00.000",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "center"
+    }
+  }, {
+    "id" : 586427437,
+    "name" : "COO Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "",
+    "fieldName" : "coo_date",
+    "position" : 8,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 80924869,
+    "cachedContents" : {
+      "non_null" : "46128",
+      "largest" : "2025-11-19T00:00:00.000",
+      "null" : "1034829",
+      "top" : [ {
+        "item" : "2000-03-08T00:00:00.000",
+        "count" : "9088"
+      }, {
+        "item" : "2000-07-03T00:00:00.000",
+        "count" : "108"
+      }, {
+        "item" : "2010-03-05T00:00:00.000",
+        "count" : "58"
+      }, {
+        "item" : "2004-12-30T00:00:00.000",
+        "count" : "52"
+      }, {
+        "item" : "2002-10-17T00:00:00.000",
+        "count" : "48"
+      }, {
+        "item" : "2005-05-26T00:00:00.000",
+        "count" : "44"
+      }, {
+        "item" : "2014-05-23T00:00:00.000",
+        "count" : "39"
+      }, {
+        "item" : "2005-04-29T00:00:00.000",
+        "count" : "38"
+      }, {
+        "item" : "2023-12-22T00:00:00.000",
+        "count" : "37"
+      }, {
+        "item" : "2006-06-27T00:00:00.000",
+        "count" : "35"
+      }, {
+        "item" : "2007-08-10T00:00:00.000",
+        "count" : "35"
+      }, {
+        "item" : "2005-09-27T00:00:00.000",
+        "count" : "34"
+      }, {
+        "item" : "2004-12-20T00:00:00.000",
+        "count" : "33"
+      }, {
+        "item" : "2004-12-22T00:00:00.000",
+        "count" : "33"
+      }, {
+        "item" : "2018-05-31T00:00:00.000",
+        "count" : "32"
+      }, {
+        "item" : "2006-10-30T00:00:00.000",
+        "count" : "31"
+      }, {
+        "item" : "2009-07-02T00:00:00.000",
+        "count" : "31"
+      }, {
+        "item" : "2005-04-27T00:00:00.000",
+        "count" : "31"
+      }, {
+        "item" : "2005-05-16T00:00:00.000",
+        "count" : "31"
+      }, {
+        "item" : "2005-11-17T00:00:00.000",
+        "count" : "31"
+      } ],
+      "smallest" : "2000-03-08T00:00:00.000",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "center"
+    }
+  }, {
+    "id" : 586427438,
+    "name" : "COC Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "",
+    "fieldName" : "coc_date",
+    "position" : 9,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 80924867,
+    "cachedContents" : {
+      "non_null" : "84272",
+      "largest" : "2025-11-19T00:00:00.000",
+      "null" : "996685",
+      "top" : [ {
+        "item" : "2018-12-11T00:00:00.000",
+        "count" : "511"
+      }, {
+        "item" : "2018-04-23T00:00:00.000",
+        "count" : "498"
+      }, {
+        "item" : "2018-12-10T00:00:00.000",
+        "count" : "387"
+      }, {
+        "item" : "2018-04-19T00:00:00.000",
+        "count" : "316"
+      }, {
+        "item" : "2018-05-14T00:00:00.000",
+        "count" : "192"
+      }, {
+        "item" : "2017-12-14T00:00:00.000",
+        "count" : "183"
+      }, {
+        "item" : "2018-04-20T00:00:00.000",
+        "count" : "179"
+      }, {
+        "item" : "2017-12-27T00:00:00.000",
+        "count" : "173"
+      }, {
+        "item" : "2019-05-20T00:00:00.000",
+        "count" : "173"
+      }, {
+        "item" : "2021-03-02T00:00:00.000",
+        "count" : "168"
+      }, {
+        "item" : "2019-08-06T00:00:00.000",
+        "count" : "162"
+      }, {
+        "item" : "2019-12-30T00:00:00.000",
+        "count" : "149"
+      }, {
+        "item" : "2024-05-13T00:00:00.000",
+        "count" : "143"
+      }, {
+        "item" : "2019-04-17T00:00:00.000",
+        "count" : "141"
+      }, {
+        "item" : "2018-12-12T00:00:00.000",
+        "count" : "137"
+      }, {
+        "item" : "2018-04-11T00:00:00.000",
+        "count" : "128"
+      }, {
+        "item" : "2018-01-12T00:00:00.000",
+        "count" : "127"
+      }, {
+        "item" : "2019-10-04T00:00:00.000",
+        "count" : "126"
+      }, {
+        "item" : "2018-12-07T00:00:00.000",
+        "count" : "124"
+      }, {
+        "item" : "2018-12-03T00:00:00.000",
+        "count" : "122"
+      } ],
+      "smallest" : "2002-06-07T00:00:00.000",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "center"
+    }
+  }, {
+    "id" : 586427439,
+    "name" : "Permit Address",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "permit_address",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 80924272,
+    "cachedContents" : {
+      "non_null" : "1080957",
+      "largest" : "YUCATAN DR",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1000 UNIVERSAL STUDIOS PLZ",
+        "count" : "4499"
+      }, {
+        "item" : "601 E ROLLINS ST",
+        "count" : "4437"
+      }, {
+        "item" : "4200 CONROY RD",
+        "count" : "4156"
+      }, {
+        "item" : " No Address ",
+        "count" : "3062"
+      }, {
+        "item" : "5800 S KIRKMAN RD",
+        "count" : "2577"
+      }, {
+        "item" : "5900 UNIVERSAL BLVD",
+        "count" : "2019"
+      }, {
+        "item" : "1414 KUHL AVE",
+        "count" : "1938"
+      }, {
+        "item" : "200 S ORANGE AVE",
+        "count" : "1701"
+      }, {
+        "item" : "390 N ORANGE AVE",
+        "count" : "1495"
+      }, {
+        "item" : "800 N MAGNOLIA AVE",
+        "count" : "1367"
+      }, {
+        "item" : "4603 W COLONIAL DR",
+        "count" : "1333"
+      }, {
+        "item" : "201 S ORANGE AVE",
+        "count" : "1259"
+      }, {
+        "item" : "20 N ORANGE AVE",
+        "count" : "1213"
+      }, {
+        "item" : "255 S ORANGE AVE",
+        "count" : "1133"
+      }, {
+        "item" : "301 E PINE ST",
+        "count" : "1132"
+      }, {
+        "item" : "6100 UNIVERSAL BLVD",
+        "count" : "1112"
+      }, {
+        "item" : "2501 N ORANGE AVE",
+        "count" : "987"
+      }, {
+        "item" : "5250 INTERNATIONAL DR",
+        "count" : "984"
+      }, {
+        "item" : "400 S ORANGE AVE",
+        "count" : "967"
+      }, {
+        "item" : "3201 E COLONIAL DR",
+        "count" : "939"
+      } ],
+      "smallest" : ".",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : { }
+  }, {
+    "id" : 586427440,
+    "name" : "Property Owner Name",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "property_owner_name",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 80924273,
+    "cachedContents" : {
+      "non_null" : "818555",
+      "largest" : " ZYLSTRA RANDALL SCOTT, ZYLSTRA TERESA MARIE",
+      "null" : "262402",
+      "top" : [ {
+        "item" : " PULTE HOME COMPANY LLC",
+        "count" : "9783"
+      }, {
+        "item" : " LENNAR HOMES LLC",
+        "count" : "9635"
+      }, {
+        "item" : " CITY OF ORLANDO",
+        "count" : "8426"
+      }, {
+        "item" : " DIVOSTA HOMES L P",
+        "count" : "7730"
+      }, {
+        "item" : " CITY OF ORLANDO/GOAA",
+        "count" : "7487"
+      }, {
+        "item" : " WEEKLEY HOMES LLC",
+        "count" : "4922"
+      }, {
+        "item" : " MATTAMY (JACKSONVILLE) PARTNERSHIP",
+        "count" : "4901"
+      }, {
+        "item" : " UNIVERSAL CITY DEVELOPMENT PARTNERS",
+        "count" : "4386"
+      }, {
+        "item" : " PULTE HOME CORP",
+        "count" : "4313"
+      }, {
+        "item" : " BEACHLINE SOUTH RESIDENTIAL LL",
+        "count" : "4077"
+      }, {
+        "item" : " WEEKLEY HOMES LP",
+        "count" : "3481"
+      }, {
+        "item" : " ADVENTIST HEALTH SYSTEM/SUNBELT INC",
+        "count" : "2833"
+      }, {
+        "item" : " LAKE NONA LAUREATE PARK LLC",
+        "count" : "2821"
+      }, {
+        "item" : " ORLANDO OUTLET OWNER LLC",
+        "count" : "2763"
+      }, {
+        "item" : " No Applicant",
+        "count" : "2461"
+      }, {
+        "item" : " HOUSING AUTHORITY OF CITY OF ORLAND",
+        "count" : "2301"
+      }, {
+        "item" : " ORLANDO HEALTH INC",
+        "count" : "2260"
+      }, {
+        "item" : " FORBES TAUBMAN ORLANDO LLC",
+        "count" : "2212"
+      }, {
+        "item" : " CAMBRIDGE HOMES LTD (OWN)",
+        "count" : "2144"
+      }, {
+        "item" : " ORLANDO NTC PARTNERS",
+        "count" : "2127"
+      } ],
+      "smallest" : " `",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : { }
+  }, {
+    "id" : 586427441,
+    "name" : "Parcel Owner Name",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "parcel_owner_name",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 80924274,
+    "cachedContents" : {
+      "non_null" : "988008",
+      "largest" : " ZZ REVOCABLE TRUST",
+      "null" : "92949",
+      "top" : [ {
+        "item" : " UNIVERSAL CITY DEVELOPMENT PAR",
+        "count" : "14666"
+      }, {
+        "item" : " CITY OF ORLANDO",
+        "count" : "11121"
+      }, {
+        "item" : " PULTE HOME COMPANY LLC",
+        "count" : "9756"
+      }, {
+        "item" : " CITY OF ORLANDO/GOAA",
+        "count" : "9377"
+      }, {
+        "item" : " ADVENTIST HEALTH SYSTEM/SUNBEL",
+        "count" : "7833"
+      }, {
+        "item" : " ORLANDO HEALTH INC",
+        "count" : "7260"
+      }, {
+        "item" : " HIGHWOODS REALTY LIMITED PARTN",
+        "count" : "6623"
+      }, {
+        "item" : " LENNAR HOMES LLC",
+        "count" : "6178"
+      }, {
+        "item" : " HOUSING AUTHORITY OF CITY OF O",
+        "count" : "5485"
+      }, {
+        "item" : " BEACHLINE SOUTH RESIDENTIAL LL",
+        "count" : "5052"
+      }, {
+        "item" : " ORLANDO OUTLET OWNER LLC",
+        "count" : "4865"
+      }, {
+        "item" : " FORBES TAUBMAN ORLANDO LLC",
+        "count" : "4160"
+      }, {
+        "item" : " SWVP ORLANDO OFFICE LLC",
+        "count" : "4053"
+      }, {
+        "item" : " TOLL SOUTHEAST LP COMPANY INC",
+        "count" : "3571"
+      }, {
+        "item" : " CENTURY HOMES FLORIDA LLC",
+        "count" : "3449"
+      }, {
+        "item" : " CONFIDENTIAL CONFIDENTIAL",
+        "count" : "2883"
+      }, {
+        "item" : " ORANGE COUNTY BCC",
+        "count" : "2750"
+      }, {
+        "item" : " AT22 CANOPY PROPERTY LLC",
+        "count" : "2285"
+      }, {
+        "item" : " DREAM FINDERS HOMES LLC",
+        "count" : "2142"
+      }, {
+        "item" : " FASHION SQUARE LAND TRUST",
+        "count" : "1854"
+      } ],
+      "smallest" : " 05NOV DEVELOPMENTS LLC, A NAER, ACEVEDO CRUZ ASHLEY ANN CRUZ GONZALEZ DEBRA, ALTMAN CARLOS ALTMAN SOLANGE MARIANA, ANDRADE JOHANNA, BRAWDY BRITNEY LOUISE MONTI JOANNE, CANELON HECTOR VASQUEZ EUNICE DEL VALLE, CASTANO GOMEZ GLORIA I VEGA KATERINA, CASTILLO RICHARD, CECI INVESTMENTS LLC, FRAZIER LISA SINGH JASWANT, GAELIAN CORP, GEBRE RAHEL BEYENE YIMER MULUGETA, INVESTMENT CONDOS LLC, KO EVELINE YU-MAN, LAWTON TIMOTHY, LEONG SHUY ENG SOE THANDAR, MARTINEZ LUIS DE JESUS DUENAS, MELENDEZ DIANA, MO HONGJIAN, M",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : { }
+  }, {
+    "id" : 586427442,
+    "name" : "Contractor",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "contractor",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 80924275,
+    "cachedContents" : {
+      "non_null" : "951967",
+      "largest" : "ZYN E YARBOROUGH",
+      "null" : "128990",
+      "top" : [ {
+        "item" : "OWNER",
+        "count" : "49672"
+      }, {
+        "item" : "ROBERT G DELLO RUSSO",
+        "count" : "9111"
+      }, {
+        "item" : "THE OWNER",
+        "count" : "6085"
+      }, {
+        "item" : "ROBERT W PARRIS",
+        "count" : "4225"
+      }, {
+        "item" : "Jonathan Pierce",
+        "count" : "3957"
+      }, {
+        "item" : "TERRY H BURD (CON)",
+        "count" : "3864"
+      }, {
+        "item" : "F (RANCE) R BORDERICK",
+        "count" : "3628"
+      }, {
+        "item" : "OWNER/TENANT",
+        "count" : "3600"
+      }, {
+        "item" : "ROBERT DEWAR",
+        "count" : "3401"
+      }, {
+        "item" : "HELMUTH L EIDEL (DO NOT USE - RETIRED)",
+        "count" : "3346"
+      }, {
+        "item" : "PAUL E WEIDNER JR (DO NOT USE)",
+        "count" : "3093"
+      }, {
+        "item" : "JOSEPH H STRADA JR (STRADA SERVICES)",
+        "count" : "2965"
+      }, {
+        "item" : "STEVE A MILLER (MILLER ELECTRICAL SERVICE)",
+        "count" : "2932"
+      }, {
+        "item" : "PETER SCHWAB",
+        "count" : "2834"
+      }, {
+        "item" : "SCOTT L EASTERBROOK (PALMER ELEC)",
+        "count" : "2788"
+      }, {
+        "item" : "LEON W MILLS",
+        "count" : "2778"
+      }, {
+        "item" : "RICHARD J DEESE",
+        "count" : "2759"
+      }, {
+        "item" : "BRIAN SPEGAL (SPEGAL PLUMBING)",
+        "count" : "2755"
+      }, {
+        "item" : "ANTHONY DESIMONE",
+        "count" : "2631"
+      }, {
+        "item" : "RAJUL PATEL",
+        "count" : "2624"
+      } ],
+      "smallest" : "`",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : { }
+  }, {
+    "id" : 586427443,
+    "name" : "Contractor Name",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "contractor_name",
+    "position" : 14,
+    "renderTypeName" : "text",
+    "tableColumnId" : 80924276,
+    "cachedContents" : {
+      "non_null" : "775217",
+      "largest" : "ZUMWALT DESIGN BUILDERS INC",
+      "null" : "305740",
+      "top" : [ {
+        "item" : "DEL AIR HEATING AC & REFRIG INC",
+        "count" : "11932"
+      }, {
+        "item" : "WAYNE AUTOMATIC FIRE SPRINKLER",
+        "count" : "10392"
+      }, {
+        "item" : "TRI CITY ELECTRICAL CONTRACTORS INC",
+        "count" : "6851"
+      }, {
+        "item" : "PALMER ELECTRIC COMPANY",
+        "count" : "6431"
+      }, {
+        "item" : "LENNAR HOMES LLC",
+        "count" : "6263"
+      }, {
+        "item" : "ENERGY AIR INC",
+        "count" : "5502"
+      }, {
+        "item" : "FIRETRONICS INC",
+        "count" : "4453"
+      }, {
+        "item" : "MATTAMY HOMES",
+        "count" : "3847"
+      }, {
+        "item" : "AIR FLOW DESIGNS LLC",
+        "count" : "3326"
+      }, {
+        "item" : "SOUTHERN FIRE PROTECTION OF ORLANDO INC",
+        "count" : "3307"
+      }, {
+        "item" : "DONT KIRBY RENTAL LLC",
+        "count" : "3254"
+      }, {
+        "item" : "A & B ELECTRIC CO INC",
+        "count" : "3061"
+      }, {
+        "item" : "PULTE HOME CORP",
+        "count" : "3039"
+      }, {
+        "item" : "JOSKO LLC",
+        "count" : "3026"
+      }, {
+        "item" : "BAYONET PLUMBING HEATING & AIR-COND",
+        "count" : "3015"
+      }, {
+        "item" : "COLLIS ROOFING INC",
+        "count" : "2970"
+      }, {
+        "item" : "MILLER ELECTRICAL SERVICES INC",
+        "count" : "2956"
+      }, {
+        "item" : "SPEGAL PLUMBING LLC",
+        "count" : "2926"
+      }, {
+        "item" : "MILLS AIR INC",
+        "count" : "2853"
+      }, {
+        "item" : "FENCE OUTLET INC",
+        "count" : "2652"
+      } ],
+      "smallest" : "\\",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : { }
+  }, {
+    "id" : 586427444,
+    "name" : "Contractor Address",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "contractor_address",
+    "position" : 15,
+    "renderTypeName" : "text",
+    "tableColumnId" : 80924277,
+    "cachedContents" : {
+      "non_null" : "883013",
+      "largest" : "WIZARD ELECTRICAL INC,SEMINOLE, FL 33772",
+      "null" : "197944",
+      "top" : [ {
+        "item" : "POBOX 568821,ORLANDO, FL 32856-8821",
+        "count" : "47024"
+      }, {
+        "item" : "531 CODISCO WAY,SANFORD, FL 32771",
+        "count" : "11992"
+      }, {
+        "item" : "222 CAPITOL CT,OCOEE, FL 34761",
+        "count" : "7562"
+      }, {
+        "item" : "875 JACKSON AVE,WINTER PARK, FL 32789",
+        "count" : "6770"
+      }, {
+        "item" : "430 WEST DR,ALTAMONTE SPRINGS, FL 32714",
+        "count" : "4546"
+      }, {
+        "item" : "411 HAMES AVE,ORLANDO, FL 32805",
+        "count" : "4497"
+      }, {
+        "item" : "1035 PINE HOLLOW POINT DR,ALTAMONTE SPRINGS, FL 32714",
+        "count" : "4436"
+      }, {
+        "item" : "5401 ENERGY AIR CT,ORLANDO, FL 32810",
+        "count" : "4425"
+      }, {
+        "item" : "175 DRENNEN RD,ORLANDO, FL 32806",
+        "count" : "4026"
+      }, {
+        "item" : "4901 Vineland Rd.,STE 500,Orlando, FL 32811",
+        "count" : "3957"
+      }, {
+        "item" : "PO BOX 180308,CASSELBERRY, FL 32718",
+        "count" : "3864"
+      }, {
+        "item" : "222 CAPITOL CT,OCOEE, FL 34761-3019",
+        "count" : "3401"
+      }, {
+        "item" : "3400 St Johns Pkwy,Sanford, FL 32771",
+        "count" : "3106"
+      }, {
+        "item" : "8950 NEW YORK AVE,HUDSON, FL 34667",
+        "count" : "3009"
+      }, {
+        "item" : "2153 PREMIER ROW,ORLANDO, FL 32809",
+        "count" : "2986"
+      }, {
+        "item" : "36200 SPIRIT CT,GRAND ISLAND, FL 32735",
+        "count" : "2966"
+      }, {
+        "item" : "6502 FOREST CITY RD,ORLANDO, FL 32810",
+        "count" : "2876"
+      }, {
+        "item" : "PO BOX 520668,LONGWOOD, FL 32752-0560",
+        "count" : "2766"
+      }, {
+        "item" : "1727 BENBOW CT,APOPKA, FL 32703",
+        "count" : "2709"
+      }, {
+        "item" : "PO BOX 160849,ALTAMONTE SPRINGS, FL 32716-0849",
+        "count" : "2696"
+      } ],
+      "smallest" : "*",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : { }
+  }, {
+    "id" : 586427445,
+    "name" : "Contractor Phone Number",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "contractor_phone_number",
+    "position" : 16,
+    "renderTypeName" : "text",
+    "tableColumnId" : 80924278,
+    "cachedContents" : {
+      "non_null" : "805727",
+      "largest" : "(989)666-3907",
+      "null" : "275230",
+      "top" : [ {
+        "item" : "(407)947-0369",
+        "count" : "47024"
+      }, {
+        "item" : "(407)656-3030",
+        "count" : "11012"
+      }, {
+        "item" : "(407)831-2665",
+        "count" : "10682"
+      }, {
+        "item" : "(407)788-3500",
+        "count" : "7114"
+      }, {
+        "item" : "(407)774-6900",
+        "count" : "4437"
+      }, {
+        "item" : "(407)422-1001",
+        "count" : "4230"
+      }, {
+        "item" : "(407)257-6940",
+        "count" : "4202"
+      }, {
+        "item" : "(407)886-3729",
+        "count" : "4141"
+      }, {
+        "item" : "(407)661-2102",
+        "count" : "3957"
+      }, {
+        "item" : "(407)331-6521",
+        "count" : "3864"
+      }, {
+        "item" : "(407)646-8700",
+        "count" : "3667"
+      }, {
+        "item" : "(407)323-4200",
+        "count" : "3286"
+      }, {
+        "item" : "(877)906-1113",
+        "count" : "3256"
+      }, {
+        "item" : "(407)293-5984",
+        "count" : "3044"
+      }, {
+        "item" : "(407)812-1822",
+        "count" : "2982"
+      }, {
+        "item" : "(407)280-5974",
+        "count" : "2966"
+      }, {
+        "item" : "(407)646-8700x794",
+        "count" : "2909"
+      }, {
+        "item" : "(407)277-1159",
+        "count" : "2876"
+      }, {
+        "item" : "(321)441-2300",
+        "count" : "2766"
+      }, {
+        "item" : "(407)895-7075",
+        "count" : "2764"
+      } ],
+      "smallest" : "(000)000-0000",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : { }
+  }, {
+    "id" : 586427446,
+    "name" : "Plan Review Type",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "plan_review_type",
+    "position" : 17,
+    "renderTypeName" : "text",
+    "tableColumnId" : 80924279,
+    "cachedContents" : {
+      "non_null" : "1080957",
+      "largest" : "Residential 3 or more",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Residential 1/2",
+        "count" : "486529"
+      }, {
+        "item" : "Commercial",
+        "count" : "317189"
+      }, {
+        "item" : "No Plan Review Type",
+        "count" : "172399"
+      }, {
+        "item" : "Residential 3 or more",
+        "count" : "104840"
+      } ],
+      "smallest" : "Commercial",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : { }
+  }, {
+    "id" : 586427447,
+    "name" : "Estimated Cost",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "estimated_cost",
+    "position" : 18,
+    "renderTypeName" : "number",
+    "tableColumnId" : 80924280,
+    "cachedContents" : {
+      "non_null" : "1080957",
+      "largest" : "365577083",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "323672"
+      }, {
+        "item" : "1000",
+        "count" : "26383"
+      }, {
+        "item" : "2000",
+        "count" : "19673"
+      }, {
+        "item" : "500",
+        "count" : "19105"
+      }, {
+        "item" : "1500",
+        "count" : "13407"
+      }, {
+        "item" : "2400",
+        "count" : "12118"
+      }, {
+        "item" : "5000",
+        "count" : "11138"
+      }, {
+        "item" : "2500",
+        "count" : "10332"
+      }, {
+        "item" : "4000",
+        "count" : "9385"
+      }, {
+        "item" : "3000",
+        "count" : "9222"
+      }, {
+        "item" : "100",
+        "count" : "8943"
+      }, {
+        "item" : "1200",
+        "count" : "8742"
+      }, {
+        "item" : "10000",
+        "count" : "8090"
+      }, {
+        "item" : "800",
+        "count" : "6446"
+      }, {
+        "item" : "3500",
+        "count" : "6190"
+      }, {
+        "item" : "6000",
+        "count" : "6033"
+      }, {
+        "item" : "1800",
+        "count" : "5409"
+      }, {
+        "item" : "300",
+        "count" : "5406"
+      }, {
+        "item" : "15000",
+        "count" : "5279"
+      }, {
+        "item" : "200",
+        "count" : "5253"
+      } ],
+      "smallest" : "-30",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : {
+      "precisionStyle" : "currency",
+      "align" : "right"
+    }
+  }, {
+    "id" : 586427448,
+    "name" : "Processed Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "",
+    "fieldName" : "processed_date",
+    "position" : 19,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 80924281,
+    "cachedContents" : {
+      "non_null" : "1075351",
+      "largest" : "2025-11-19T00:00:00.000",
+      "null" : "5606",
+      "top" : [ {
+        "item" : "1994-02-16T00:00:00.000",
+        "count" : "997"
+      }, {
+        "item" : "1988-06-08T00:00:00.000",
+        "count" : "340"
+      }, {
+        "item" : "2004-10-04T00:00:00.000",
+        "count" : "339"
+      }, {
+        "item" : "1988-05-26T00:00:00.000",
+        "count" : "303"
+      }, {
+        "item" : "1996-06-12T00:00:00.000",
+        "count" : "296"
+      }, {
+        "item" : "1997-10-31T00:00:00.000",
+        "count" : "288"
+      }, {
+        "item" : "2023-01-25T00:00:00.000",
+        "count" : "287"
+      }, {
+        "item" : "2023-03-28T00:00:00.000",
+        "count" : "281"
+      }, {
+        "item" : "2023-06-28T00:00:00.000",
+        "count" : "280"
+      }, {
+        "item" : "2004-08-21T00:00:00.000",
+        "count" : "280"
+      }, {
+        "item" : "1996-05-03T00:00:00.000",
+        "count" : "277"
+      }, {
+        "item" : "2005-03-07T00:00:00.000",
+        "count" : "277"
+      }, {
+        "item" : "1991-07-19T00:00:00.000",
+        "count" : "274"
+      }, {
+        "item" : "2004-10-28T00:00:00.000",
+        "count" : "274"
+      }, {
+        "item" : "2004-10-21T00:00:00.000",
+        "count" : "273"
+      }, {
+        "item" : "2004-06-03T00:00:00.000",
+        "count" : "273"
+      }, {
+        "item" : "2006-03-30T00:00:00.000",
+        "count" : "272"
+      }, {
+        "item" : "2005-12-29T00:00:00.000",
+        "count" : "272"
+      }, {
+        "item" : "2022-06-20T00:00:00.000",
+        "count" : "272"
+      }, {
+        "item" : "1998-10-28T00:00:00.000",
+        "count" : "272"
+      } ],
+      "smallest" : "1907-07-26T00:00:00.000",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "center"
+    }
+  }, {
+    "id" : 586427449,
+    "name" : "Under Review Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "",
+    "fieldName" : "under_review_date",
+    "position" : 20,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 80924861,
+    "cachedContents" : {
+      "non_null" : "91321",
+      "largest" : "2025-11-19T00:00:00.000",
+      "null" : "989636",
+      "top" : [ {
+        "item" : "2021-03-16T00:00:00.000",
+        "count" : "120"
+      }, {
+        "item" : "2025-01-13T00:00:00.000",
+        "count" : "115"
+      }, {
+        "item" : "2018-02-26T00:00:00.000",
+        "count" : "112"
+      }, {
+        "item" : "2018-04-23T00:00:00.000",
+        "count" : "108"
+      }, {
+        "item" : "2022-02-23T00:00:00.000",
+        "count" : "99"
+      }, {
+        "item" : "2020-01-28T00:00:00.000",
+        "count" : "98"
+      }, {
+        "item" : "2018-01-12T00:00:00.000",
+        "count" : "97"
+      }, {
+        "item" : "2022-01-04T00:00:00.000",
+        "count" : "96"
+      }, {
+        "item" : "2022-06-16T00:00:00.000",
+        "count" : "93"
+      }, {
+        "item" : "2018-02-14T00:00:00.000",
+        "count" : "93"
+      }, {
+        "item" : "2021-07-23T00:00:00.000",
+        "count" : "92"
+      }, {
+        "item" : "2018-12-11T00:00:00.000",
+        "count" : "91"
+      }, {
+        "item" : "2018-10-24T00:00:00.000",
+        "count" : "91"
+      }, {
+        "item" : "2018-05-02T00:00:00.000",
+        "count" : "88"
+      }, {
+        "item" : "2020-12-29T00:00:00.000",
+        "count" : "87"
+      }, {
+        "item" : "2022-03-08T00:00:00.000",
+        "count" : "87"
+      }, {
+        "item" : "2022-11-30T00:00:00.000",
+        "count" : "86"
+      }, {
+        "item" : "2019-10-15T00:00:00.000",
+        "count" : "85"
+      }, {
+        "item" : "2021-06-22T00:00:00.000",
+        "count" : "84"
+      }, {
+        "item" : "2018-09-26T00:00:00.000",
+        "count" : "83"
+      } ],
+      "smallest" : "2017-11-19T00:00:00.000",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "center"
+    }
+  }, {
+    "id" : 586427450,
+    "name" : "PreScreen Completed Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "",
+    "fieldName" : "prescreen_completed_date",
+    "position" : 21,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 80924863,
+    "cachedContents" : {
+      "non_null" : "278937",
+      "largest" : "2025-11-19T00:00:00.000",
+      "null" : "802020",
+      "top" : [ {
+        "item" : "2023-06-28T00:00:00.000",
+        "count" : "270"
+      }, {
+        "item" : "2022-11-29T00:00:00.000",
+        "count" : "261"
+      }, {
+        "item" : "2018-02-26T00:00:00.000",
+        "count" : "257"
+      }, {
+        "item" : "2022-06-20T00:00:00.000",
+        "count" : "257"
+      }, {
+        "item" : "2023-02-15T00:00:00.000",
+        "count" : "248"
+      }, {
+        "item" : "2022-09-14T00:00:00.000",
+        "count" : "239"
+      }, {
+        "item" : "2022-08-25T00:00:00.000",
+        "count" : "238"
+      }, {
+        "item" : "2022-05-24T00:00:00.000",
+        "count" : "236"
+      }, {
+        "item" : "2019-11-06T00:00:00.000",
+        "count" : "231"
+      }, {
+        "item" : "2023-08-28T00:00:00.000",
+        "count" : "230"
+      }, {
+        "item" : "2018-10-24T00:00:00.000",
+        "count" : "228"
+      }, {
+        "item" : "2024-03-20T00:00:00.000",
+        "count" : "226"
+      }, {
+        "item" : "2023-02-08T00:00:00.000",
+        "count" : "225"
+      }, {
+        "item" : "2020-03-30T00:00:00.000",
+        "count" : "224"
+      }, {
+        "item" : "2022-06-09T00:00:00.000",
+        "count" : "223"
+      }, {
+        "item" : "2022-12-01T00:00:00.000",
+        "count" : "222"
+      }, {
+        "item" : "2018-04-23T00:00:00.000",
+        "count" : "222"
+      }, {
+        "item" : "2023-03-28T00:00:00.000",
+        "count" : "221"
+      }, {
+        "item" : "2021-03-16T00:00:00.000",
+        "count" : "220"
+      }, {
+        "item" : "2022-03-08T00:00:00.000",
+        "count" : "220"
+      } ],
+      "smallest" : "2017-11-19T00:00:00.000",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "center"
+    }
+  }, {
+    "id" : 586427451,
+    "name" : "Review Started Date Excluding PreScreen",
+    "dataTypeName" : "calendar_date",
+    "description" : "",
+    "fieldName" : "review_started_date_excluding",
+    "position" : 22,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 80924284,
+    "width" : 393,
+    "cachedContents" : {
+      "non_null" : "633174",
+      "largest" : "2025-11-19T00:00:00.000",
+      "null" : "447783",
+      "top" : [ {
+        "item" : "2004-08-21T00:00:00.000",
+        "count" : "276"
+      }, {
+        "item" : "2004-06-03T00:00:00.000",
+        "count" : "267"
+      }, {
+        "item" : "2004-08-26T00:00:00.000",
+        "count" : "265"
+      }, {
+        "item" : "2006-03-03T00:00:00.000",
+        "count" : "262"
+      }, {
+        "item" : "2004-08-28T00:00:00.000",
+        "count" : "257"
+      }, {
+        "item" : "2005-03-07T00:00:00.000",
+        "count" : "253"
+      }, {
+        "item" : "2004-05-20T00:00:00.000",
+        "count" : "253"
+      }, {
+        "item" : "2005-07-06T00:00:00.000",
+        "count" : "248"
+      }, {
+        "item" : "2004-10-21T00:00:00.000",
+        "count" : "246"
+      }, {
+        "item" : "2002-10-24T00:00:00.000",
+        "count" : "245"
+      }, {
+        "item" : "2004-08-25T00:00:00.000",
+        "count" : "245"
+      }, {
+        "item" : "2005-12-27T00:00:00.000",
+        "count" : "244"
+      }, {
+        "item" : "2004-10-28T00:00:00.000",
+        "count" : "244"
+      }, {
+        "item" : "2004-10-04T00:00:00.000",
+        "count" : "243"
+      }, {
+        "item" : "2004-12-16T00:00:00.000",
+        "count" : "243"
+      }, {
+        "item" : "2005-12-29T00:00:00.000",
+        "count" : "243"
+      }, {
+        "item" : "2004-12-28T00:00:00.000",
+        "count" : "242"
+      }, {
+        "item" : "2005-02-17T00:00:00.000",
+        "count" : "238"
+      }, {
+        "item" : "2004-12-07T00:00:00.000",
+        "count" : "237"
+      }, {
+        "item" : "2005-10-10T00:00:00.000",
+        "count" : "236"
+      } ],
+      "smallest" : "1982-03-20T00:00:00.000",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "center"
+    }
+  }, {
+    "id" : 586427452,
+    "name" : "Review Started Including PreScreen",
+    "dataTypeName" : "calendar_date",
+    "description" : "",
+    "fieldName" : "review_started_including",
+    "position" : 23,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 80925550,
+    "cachedContents" : {
+      "non_null" : "24653",
+      "largest" : "2025-11-19T00:00:00.000",
+      "null" : "1056304",
+      "top" : [ {
+        "item" : "2016-05-04T00:00:00.000",
+        "count" : "48"
+      }, {
+        "item" : "2025-03-13T00:00:00.000",
+        "count" : "46"
+      }, {
+        "item" : "2005-10-12T00:00:00.000",
+        "count" : "45"
+      }, {
+        "item" : "2023-12-28T00:00:00.000",
+        "count" : "42"
+      }, {
+        "item" : "2025-02-10T00:00:00.000",
+        "count" : "41"
+      }, {
+        "item" : "2025-10-23T00:00:00.000",
+        "count" : "39"
+      }, {
+        "item" : "2025-01-21T00:00:00.000",
+        "count" : "39"
+      }, {
+        "item" : "2013-01-23T00:00:00.000",
+        "count" : "38"
+      }, {
+        "item" : "2025-10-21T00:00:00.000",
+        "count" : "37"
+      }, {
+        "item" : "2005-10-05T00:00:00.000",
+        "count" : "36"
+      }, {
+        "item" : "2024-12-04T00:00:00.000",
+        "count" : "35"
+      }, {
+        "item" : "2004-12-17T00:00:00.000",
+        "count" : "35"
+      }, {
+        "item" : "2017-07-25T00:00:00.000",
+        "count" : "35"
+      }, {
+        "item" : "2025-08-19T00:00:00.000",
+        "count" : "34"
+      }, {
+        "item" : "2005-05-13T00:00:00.000",
+        "count" : "34"
+      }, {
+        "item" : "2024-12-30T00:00:00.000",
+        "count" : "34"
+      }, {
+        "item" : "2025-10-22T00:00:00.000",
+        "count" : "34"
+      }, {
+        "item" : "2005-10-13T00:00:00.000",
+        "count" : "33"
+      }, {
+        "item" : "2010-12-20T00:00:00.000",
+        "count" : "33"
+      }, {
+        "item" : "2025-01-22T00:00:00.000",
+        "count" : "33"
+      } ],
+      "smallest" : "1993-04-22T00:00:00.000",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "center"
+    }
+  }, {
+    "id" : 586427453,
+    "name" : "# of Cycles",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "of_cycles",
+    "position" : 24,
+    "renderTypeName" : "number",
+    "tableColumnId" : 80924286,
+    "cachedContents" : {
+      "non_null" : "1080957",
+      "largest" : "96",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1",
+        "count" : "626781"
+      }, {
+        "item" : "0",
+        "count" : "237171"
+      }, {
+        "item" : "2",
+        "count" : "131600"
+      }, {
+        "item" : "3",
+        "count" : "48904"
+      }, {
+        "item" : "4",
+        "count" : "18969"
+      }, {
+        "item" : "5",
+        "count" : "8281"
+      }, {
+        "item" : "6",
+        "count" : "4153"
+      }, {
+        "item" : "7",
+        "count" : "2131"
+      }, {
+        "item" : "8",
+        "count" : "1131"
+      }, {
+        "item" : "9",
+        "count" : "671"
+      }, {
+        "item" : "10",
+        "count" : "370"
+      }, {
+        "item" : "11",
+        "count" : "214"
+      }, {
+        "item" : "12",
+        "count" : "168"
+      }, {
+        "item" : "13",
+        "count" : "87"
+      }, {
+        "item" : "15",
+        "count" : "85"
+      }, {
+        "item" : "14",
+        "count" : "75"
+      }, {
+        "item" : "16",
+        "count" : "64"
+      }, {
+        "item" : "17",
+        "count" : "26"
+      }, {
+        "item" : "18",
+        "count" : "22"
+      }, {
+        "item" : "19",
+        "count" : "12"
+      } ],
+      "smallest" : "0",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : {
+      "align" : "right"
+    }
+  }, {
+    "id" : 586427454,
+    "name" : "# of PDoxWkflw",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "of_pdoxwkflw",
+    "position" : 25,
+    "renderTypeName" : "number",
+    "tableColumnId" : 80924287,
+    "cachedContents" : {
+      "non_null" : "1080957",
+      "largest" : "23",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "1065270"
+      }, {
+        "item" : "1",
+        "count" : "10528"
+      }, {
+        "item" : "2",
+        "count" : "3127"
+      }, {
+        "item" : "3",
+        "count" : "1089"
+      }, {
+        "item" : "4",
+        "count" : "437"
+      }, {
+        "item" : "5",
+        "count" : "188"
+      }, {
+        "item" : "6",
+        "count" : "120"
+      }, {
+        "item" : "7",
+        "count" : "63"
+      }, {
+        "item" : "8",
+        "count" : "43"
+      }, {
+        "item" : "9",
+        "count" : "23"
+      }, {
+        "item" : "10",
+        "count" : "18"
+      }, {
+        "item" : "11",
+        "count" : "14"
+      }, {
+        "item" : "12",
+        "count" : "12"
+      }, {
+        "item" : "13",
+        "count" : "8"
+      }, {
+        "item" : "15",
+        "count" : "6"
+      }, {
+        "item" : "17",
+        "count" : "4"
+      }, {
+        "item" : "14",
+        "count" : "3"
+      }, {
+        "item" : "16",
+        "count" : "2"
+      }, {
+        "item" : "18",
+        "count" : "1"
+      }, {
+        "item" : "23",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : {
+      "align" : "right"
+    }
+  }, {
+    "id" : 586427455,
+    "name" : "Collect Permit Fees Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "",
+    "fieldName" : "collect_permit_fees_date",
+    "position" : 26,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 80924868,
+    "cachedContents" : {
+      "non_null" : "267082",
+      "largest" : "2025-11-19T00:00:00.000",
+      "null" : "813875",
+      "top" : [ {
+        "item" : "2023-06-28T00:00:00.000",
+        "count" : "246"
+      }, {
+        "item" : "2022-11-29T00:00:00.000",
+        "count" : "244"
+      }, {
+        "item" : "2022-06-09T00:00:00.000",
+        "count" : "243"
+      }, {
+        "item" : "2020-03-26T00:00:00.000",
+        "count" : "241"
+      }, {
+        "item" : "2022-06-08T00:00:00.000",
+        "count" : "238"
+      }, {
+        "item" : "2023-02-08T00:00:00.000",
+        "count" : "237"
+      }, {
+        "item" : "2022-06-20T00:00:00.000",
+        "count" : "234"
+      }, {
+        "item" : "2023-04-18T00:00:00.000",
+        "count" : "227"
+      }, {
+        "item" : "2023-10-24T00:00:00.000",
+        "count" : "223"
+      }, {
+        "item" : "2022-03-22T00:00:00.000",
+        "count" : "222"
+      }, {
+        "item" : "2024-03-21T00:00:00.000",
+        "count" : "218"
+      }, {
+        "item" : "2023-08-28T00:00:00.000",
+        "count" : "218"
+      }, {
+        "item" : "2020-03-30T00:00:00.000",
+        "count" : "218"
+      }, {
+        "item" : "2018-06-18T00:00:00.000",
+        "count" : "216"
+      }, {
+        "item" : "2022-05-25T00:00:00.000",
+        "count" : "215"
+      }, {
+        "item" : "2021-07-26T00:00:00.000",
+        "count" : "214"
+      }, {
+        "item" : "2023-02-15T00:00:00.000",
+        "count" : "214"
+      }, {
+        "item" : "2022-03-08T00:00:00.000",
+        "count" : "214"
+      }, {
+        "item" : "2023-04-10T00:00:00.000",
+        "count" : "212"
+      }, {
+        "item" : "2019-11-25T00:00:00.000",
+        "count" : "212"
+      } ],
+      "smallest" : "2017-11-19T00:00:00.000",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "center"
+    }
+  }, {
+    "id" : 586427456,
+    "name" : "Permit Address Lat/Long",
+    "dataTypeName" : "point",
+    "description" : "",
+    "fieldName" : "geocoded_column",
+    "position" : 27,
+    "renderTypeName" : "point",
+    "tableColumnId" : 80956572,
+    "cachedContents" : {
+      "non_null" : "67249",
+      "null" : "1013708",
+      "top" : [ {
+        "item" : {
+          "coordinates" : [ -81.431556019, 28.48550898 ],
+          "type" : "Point"
+        },
+        "count" : "803"
+      }, {
+        "item" : {
+          "coordinates" : [ -81.461548983, 28.473911988 ],
+          "type" : "Point"
+        },
+        "count" : "197"
+      }, {
+        "item" : {
+          "coordinates" : [ -81.447460009, 28.468371005 ],
+          "type" : "Point"
+        },
+        "count" : "184"
+      }, {
+        "item" : {
+          "coordinates" : [ -81.473255987, 28.476014002 ],
+          "type" : "Point"
+        },
+        "count" : "159"
+      }, {
+        "item" : {
+          "coordinates" : [ -81.373400028, 28.528534001 ],
+          "type" : "Point"
+        },
+        "count" : "156"
+      }, {
+        "item" : {
+          "coordinates" : [ -81.378522041, 28.539497991 ],
+          "type" : "Point"
+        },
+        "count" : "149"
+      }, {
+        "item" : {
+          "coordinates" : [ -81.30719699, 28.482397994 ],
+          "type" : "Point"
+        },
+        "count" : "144"
+      }, {
+        "item" : {
+          "coordinates" : [ -81.44021201, 28.487614011 ],
+          "type" : "Point"
+        },
+        "count" : "138"
+      }, {
+        "item" : {
+          "coordinates" : [ -81.440098016, 28.484654989 ],
+          "type" : "Point"
+        },
+        "count" : "137"
+      }, {
+        "item" : {
+          "coordinates" : [ -81.305210844, 28.431160601 ],
+          "type" : "Point"
+        },
+        "count" : "136"
+      }, {
+        "item" : {
+          "coordinates" : [ -81.378014014, 28.540087994 ],
+          "type" : "Point"
+        },
+        "count" : "135"
+      }, {
+        "item" : {
+          "coordinates" : [ -81.312899031, 28.513870993 ],
+          "type" : "Point"
+        },
+        "count" : "127"
+      }, {
+        "item" : {
+          "coordinates" : [ -81.379444972, 28.538819979 ],
+          "type" : "Point"
+        },
+        "count" : "124"
+      }, {
+        "item" : {
+          "coordinates" : [ -81.379473974, 28.542528007 ],
+          "type" : "Point"
+        },
+        "count" : "123"
+      }, {
+        "item" : {
+          "coordinates" : [ -81.369692041, 28.541856994 ],
+          "type" : "Point"
+        },
+        "count" : "120"
+      }, {
+        "item" : {
+          "coordinates" : [ -81.374091032, 28.541810014 ],
+          "type" : "Point"
+        },
+        "count" : "119"
+      }, {
+        "item" : {
+          "coordinates" : [ -81.303023976, 28.514204006 ],
+          "type" : "Point"
+        },
+        "count" : "109"
+      }, {
+        "item" : {
+          "coordinates" : [ -81.374886977, 28.541775983 ],
+          "type" : "Point"
+        },
+        "count" : "107"
+      }, {
+        "item" : {
+          "coordinates" : [ -81.450557031, 28.472105595 ],
+          "type" : "Point"
+        },
+        "count" : "105"
+      }, {
+        "item" : {
+          "coordinates" : [ -81.375410008, 28.545420015 ],
+          "type" : "Point"
+        },
+        "count" : "100"
+      } ],
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : { }
+  }, {
+    "id" : 586427457,
+    "name" : "Pending Issuance Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "",
+    "fieldName" : "pending_issuance_date",
+    "position" : 28,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 80924870,
+    "cachedContents" : {
+      "non_null" : "265603",
+      "largest" : "2025-11-19T00:00:00.000",
+      "null" : "815354",
+      "top" : [ {
+        "item" : "2017-11-18T00:00:00.000",
+        "count" : "325"
+      }, {
+        "item" : "2018-06-20T00:00:00.000",
+        "count" : "252"
+      }, {
+        "item" : "2022-08-03T00:00:00.000",
+        "count" : "233"
+      }, {
+        "item" : "2022-05-25T00:00:00.000",
+        "count" : "230"
+      }, {
+        "item" : "2022-09-19T00:00:00.000",
+        "count" : "225"
+      }, {
+        "item" : "2022-09-15T00:00:00.000",
+        "count" : "222"
+      }, {
+        "item" : "2023-04-17T00:00:00.000",
+        "count" : "221"
+      }, {
+        "item" : "2018-03-26T00:00:00.000",
+        "count" : "219"
+      }, {
+        "item" : "2017-11-01T00:00:00.000",
+        "count" : "218"
+      }, {
+        "item" : "2023-06-28T00:00:00.000",
+        "count" : "217"
+      }, {
+        "item" : "2023-08-28T00:00:00.000",
+        "count" : "216"
+      }, {
+        "item" : "2023-07-05T00:00:00.000",
+        "count" : "216"
+      }, {
+        "item" : "2023-04-25T00:00:00.000",
+        "count" : "214"
+      }, {
+        "item" : "2022-01-27T00:00:00.000",
+        "count" : "211"
+      }, {
+        "item" : "2023-02-09T00:00:00.000",
+        "count" : "210"
+      }, {
+        "item" : "2023-12-12T00:00:00.000",
+        "count" : "210"
+      }, {
+        "item" : "2022-09-27T00:00:00.000",
+        "count" : "209"
+      }, {
+        "item" : "2020-07-23T00:00:00.000",
+        "count" : "208"
+      }, {
+        "item" : "2022-03-15T00:00:00.000",
+        "count" : "208"
+      }, {
+        "item" : "2024-09-19T00:00:00.000",
+        "count" : "207"
+      } ],
+      "smallest" : "2017-10-29T00:00:00.000",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "center"
+    }
+  }, {
+    "id" : 586427458,
+    "name" : "Issue Permit Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "",
+    "fieldName" : "issue_permit_date",
+    "position" : 29,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 80924866,
+    "cachedContents" : {
+      "non_null" : "942006",
+      "largest" : "2025-11-19T00:00:00.000",
+      "null" : "138951",
+      "top" : [ {
+        "item" : "2006-02-20T00:00:00.000",
+        "count" : "309"
+      }, {
+        "item" : "2006-01-20T00:00:00.000",
+        "count" : "298"
+      }, {
+        "item" : "2004-08-21T00:00:00.000",
+        "count" : "275"
+      }, {
+        "item" : "2006-03-13T00:00:00.000",
+        "count" : "257"
+      }, {
+        "item" : "2004-08-28T00:00:00.000",
+        "count" : "256"
+      }, {
+        "item" : "2004-12-17T00:00:00.000",
+        "count" : "254"
+      }, {
+        "item" : "2018-08-07T00:00:00.000",
+        "count" : "254"
+      }, {
+        "item" : "2006-11-01T00:00:00.000",
+        "count" : "254"
+      }, {
+        "item" : "2005-02-17T00:00:00.000",
+        "count" : "251"
+      }, {
+        "item" : "2000-03-13T00:00:00.000",
+        "count" : "250"
+      }, {
+        "item" : "2023-03-14T00:00:00.000",
+        "count" : "248"
+      }, {
+        "item" : "2006-03-07T00:00:00.000",
+        "count" : "247"
+      }, {
+        "item" : "2004-08-25T00:00:00.000",
+        "count" : "247"
+      }, {
+        "item" : "2005-05-12T00:00:00.000",
+        "count" : "246"
+      }, {
+        "item" : "2006-03-22T00:00:00.000",
+        "count" : "245"
+      }, {
+        "item" : "2022-03-22T00:00:00.000",
+        "count" : "245"
+      }, {
+        "item" : "2022-03-17T00:00:00.000",
+        "count" : "243"
+      }, {
+        "item" : "2005-11-21T00:00:00.000",
+        "count" : "243"
+      }, {
+        "item" : "2022-03-15T00:00:00.000",
+        "count" : "240"
+      }, {
+        "item" : "2004-08-24T00:00:00.000",
+        "count" : "239"
+      } ],
+      "smallest" : "1907-07-26T00:00:00.000",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "center"
+    }
+  }, {
+    "id" : 586427459,
+    "name" : "ProjectDox Batch Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "",
+    "fieldName" : "pdoxbatch_date",
+    "position" : 30,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 80924865,
+    "cachedContents" : {
+      "non_null" : "72123",
+      "largest" : "2025-11-19T00:00:00.000",
+      "null" : "1008834",
+      "top" : [ {
+        "item" : "2021-10-28T00:00:00.000",
+        "count" : "114"
+      }, {
+        "item" : "2021-06-09T00:00:00.000",
+        "count" : "94"
+      }, {
+        "item" : "2022-03-22T00:00:00.000",
+        "count" : "92"
+      }, {
+        "item" : "2018-10-18T00:00:00.000",
+        "count" : "92"
+      }, {
+        "item" : "2022-06-10T00:00:00.000",
+        "count" : "92"
+      }, {
+        "item" : "2019-04-25T00:00:00.000",
+        "count" : "87"
+      }, {
+        "item" : "2023-03-14T00:00:00.000",
+        "count" : "87"
+      }, {
+        "item" : "2022-03-17T00:00:00.000",
+        "count" : "85"
+      }, {
+        "item" : "2018-04-26T00:00:00.000",
+        "count" : "85"
+      }, {
+        "item" : "2021-10-20T00:00:00.000",
+        "count" : "84"
+      }, {
+        "item" : "2021-08-11T00:00:00.000",
+        "count" : "84"
+      }, {
+        "item" : "2020-12-16T00:00:00.000",
+        "count" : "83"
+      }, {
+        "item" : "2021-09-09T00:00:00.000",
+        "count" : "83"
+      }, {
+        "item" : "2018-11-20T00:00:00.000",
+        "count" : "82"
+      }, {
+        "item" : "2018-03-13T00:00:00.000",
+        "count" : "82"
+      }, {
+        "item" : "2023-07-26T00:00:00.000",
+        "count" : "82"
+      }, {
+        "item" : "2021-02-09T00:00:00.000",
+        "count" : "82"
+      }, {
+        "item" : "2021-05-24T00:00:00.000",
+        "count" : "82"
+      }, {
+        "item" : "2021-09-23T00:00:00.000",
+        "count" : "82"
+      }, {
+        "item" : "2021-10-05T00:00:00.000",
+        "count" : "81"
+      } ],
+      "smallest" : "2017-11-20T00:00:00.000",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "center"
+    }
+  }, {
+    "id" : 586427460,
+    "name" : "Days to Issue Permit",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "day_to_issuance",
+    "position" : 31,
+    "renderTypeName" : "number",
+    "tableColumnId" : 81070192,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "1080957",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : { }
+  }, {
+    "id" : 586427461,
+    "name" : "Project Name",
+    "dataTypeName" : "text",
+    "description" : "Project Name",
+    "fieldName" : "project_name",
+    "position" : 32,
+    "renderTypeName" : "text",
+    "tableColumnId" : 150294799,
+    "cachedContents" : {
+      "non_null" : "942180",
+      "largest" : "ZYSK REMODEL",
+      "null" : "138777",
+      "top" : [ {
+        "item" : "HURRICANE CHARLEY",
+        "count" : "4067"
+      }, {
+        "item" : "VILLAGES OF SOUTHPORT",
+        "count" : "2746"
+      }, {
+        "item" : "RE-ROOF",
+        "count" : "2235"
+      }, {
+        "item" : "PULTE HOMES",
+        "count" : "1659"
+      }, {
+        "item" : "REROOF",
+        "count" : "1558"
+      }, {
+        "item" : "DOVER VILLAGE",
+        "count" : "1447"
+      }, {
+        "item" : "LAUREATE PARK/LAKE NONA",
+        "count" : "1197"
+      }, {
+        "item" : "FENCE",
+        "count" : "1091"
+      }, {
+        "item" : "PULTE HOME CORP",
+        "count" : "1042"
+      }, {
+        "item" : "BALDWIN PARK TOWNHOMES",
+        "count" : "902"
+      }, {
+        "item" : "COLONIAL GARDEN APARTMENTS",
+        "count" : "893"
+      }, {
+        "item" : "ORLANDO HOUSING AUTHORITY",
+        "count" : "823"
+      }, {
+        "item" : "CENTEX HOMES",
+        "count" : "743"
+      }, {
+        "item" : "RE ROOF",
+        "count" : "707"
+      }, {
+        "item" : "CITY OF ORLANDO",
+        "count" : "670"
+      }, {
+        "item" : "BP447 LANDSIDE MAIN TICKET LOB",
+        "count" : "642"
+      }, {
+        "item" : "NORTHLAKE@ MORNING SIDE",
+        "count" : "640"
+      }, {
+        "item" : "REPIPE",
+        "count" : "622"
+      }, {
+        "item" : "ORMC EXPANSION PROJECT",
+        "count" : "606"
+      }, {
+        "item" : "REPAIR/REPLACE",
+        "count" : "604"
+      } ],
+      "smallest" : "`",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : { }
+  }, {
+    "id" : 586427462,
+    "name" : "Application Status",
+    "dataTypeName" : "text",
+    "description" : "Application Status",
+    "fieldName" : "application_status",
+    "position" : 33,
+    "renderTypeName" : "text",
+    "tableColumnId" : 150294793,
+    "cachedContents" : {
+      "non_null" : "1080949",
+      "largest" : "Void",
+      "null" : "8",
+      "top" : [ {
+        "item" : "Finaled",
+        "count" : "623526"
+      }, {
+        "item" : "Closed",
+        "count" : "382529"
+      }, {
+        "item" : "Open",
+        "count" : "67507"
+      }, {
+        "item" : "Hold",
+        "count" : "6657"
+      }, {
+        "item" : "HardHold",
+        "count" : "437"
+      }, {
+        "item" : "Completed",
+        "count" : "164"
+      }, {
+        "item" : "Hardhold",
+        "count" : "65"
+      }, {
+        "item" : "Stop Work",
+        "count" : "51"
+      }, {
+        "item" : "Void",
+        "count" : "13"
+      } ],
+      "smallest" : "Closed",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : { }
+  }, {
+    "id" : 586427463,
+    "name" : "Location",
+    "dataTypeName" : "text",
+    "description" : "Location",
+    "fieldName" : "location",
+    "position" : 34,
+    "renderTypeName" : "text",
+    "tableColumnId" : 150294797,
+    "cachedContents" : {
+      "non_null" : "177299",
+      "largest" : "Z-3",
+      "null" : "903658",
+      "top" : [ {
+        "item" : "1",
+        "count" : "2209"
+      }, {
+        "item" : "100",
+        "count" : "757"
+      }, {
+        "item" : "A",
+        "count" : "680"
+      }, {
+        "item" : "1ST FL",
+        "count" : "560"
+      }, {
+        "item" : "200",
+        "count" : "549"
+      }, {
+        "item" : "2ND FL",
+        "count" : "540"
+      }, {
+        "item" : "300",
+        "count" : "535"
+      }, {
+        "item" : "B",
+        "count" : "463"
+      }, {
+        "item" : "1ST",
+        "count" : "461"
+      }, {
+        "item" : "101",
+        "count" : "406"
+      }, {
+        "item" : "3RD FL",
+        "count" : "391"
+      }, {
+        "item" : "3",
+        "count" : "384"
+      }, {
+        "item" : "103",
+        "count" : "383"
+      }, {
+        "item" : "4",
+        "count" : "379"
+      }, {
+        "item" : "10",
+        "count" : "370"
+      }, {
+        "item" : "2",
+        "count" : "359"
+      }, {
+        "item" : "104",
+        "count" : "353"
+      }, {
+        "item" : "5",
+        "count" : "351"
+      }, {
+        "item" : "500",
+        "count" : "351"
+      }, {
+        "item" : "4TH FL",
+        "count" : "345"
+      } ],
+      "smallest" : "`",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : { }
+  }, {
+    "id" : 586427464,
+    "name" : "Square Footage",
+    "dataTypeName" : "number",
+    "description" : "Square Footage",
+    "fieldName" : "square_footage",
+    "position" : 35,
+    "renderTypeName" : "number",
+    "tableColumnId" : 150294794,
+    "cachedContents" : {
+      "non_null" : "1049559",
+      "largest" : "290290000",
+      "null" : "31398",
+      "top" : [ {
+        "item" : "0",
+        "count" : "908774"
+      }, {
+        "item" : "2247",
+        "count" : "1115"
+      }, {
+        "item" : "2403",
+        "count" : "928"
+      }, {
+        "item" : "2177",
+        "count" : "809"
+      }, {
+        "item" : "1874",
+        "count" : "691"
+      }, {
+        "item" : "2328",
+        "count" : "642"
+      }, {
+        "item" : "2172",
+        "count" : "624"
+      }, {
+        "item" : "1000",
+        "count" : "540"
+      }, {
+        "item" : "200",
+        "count" : "528"
+      }, {
+        "item" : "2113",
+        "count" : "498"
+      }, {
+        "item" : "120",
+        "count" : "468"
+      }, {
+        "item" : "2000",
+        "count" : "462"
+      }, {
+        "item" : "400",
+        "count" : "460"
+      }, {
+        "item" : "1500",
+        "count" : "443"
+      }, {
+        "item" : "1200",
+        "count" : "441"
+      }, {
+        "item" : "100",
+        "count" : "439"
+      }, {
+        "item" : "3286",
+        "count" : "409"
+      }, {
+        "item" : "1800",
+        "count" : "409"
+      }, {
+        "item" : "2738",
+        "count" : "393"
+      }, {
+        "item" : "3000",
+        "count" : "380"
+      } ],
+      "smallest" : "0",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : { }
+  }, {
+    "id" : 586427465,
+    "name" : "Neighborhood",
+    "dataTypeName" : "text",
+    "description" : "Neighborhood",
+    "fieldName" : "neighborhood",
+    "position" : 36,
+    "renderTypeName" : "text",
+    "tableColumnId" : 150294798,
+    "cachedContents" : {
+      "non_null" : "976545",
+      "largest" : "Windhover",
+      "null" : "104412",
+      "top" : [ {
+        "item" : "College Park",
+        "count" : "65435"
+      }, {
+        "item" : "Lake Nona South",
+        "count" : "57546"
+      }, {
+        "item" : "Florida Center",
+        "count" : "44879"
+      }, {
+        "item" : "Central Business District",
+        "count" : "35669"
+      }, {
+        "item" : "Vista East",
+        "count" : "35026"
+      }, {
+        "item" : "Metro West",
+        "count" : "34604"
+      }, {
+        "item" : "Baldwin Park",
+        "count" : "29157"
+      }, {
+        "item" : "Colonialtown North",
+        "count" : "19165"
+      }, {
+        "item" : "Storey Park",
+        "count" : "18863"
+      }, {
+        "item" : "Lake Nona Central",
+        "count" : "18301"
+      }, {
+        "item" : "Airport North",
+        "count" : "18131"
+      }, {
+        "item" : "Engelwood Park",
+        "count" : "16431"
+      }, {
+        "item" : "Millenia",
+        "count" : "15832"
+      }, {
+        "item" : "South Orange",
+        "count" : "15708"
+      }, {
+        "item" : "Colonial Town Center",
+        "count" : "14192"
+      }, {
+        "item" : "Northlake Park at Lake Nona",
+        "count" : "13827"
+      }, {
+        "item" : "Lake Eola Heights",
+        "count" : "13639"
+      }, {
+        "item" : "Florida Center North",
+        "count" : "13397"
+      }, {
+        "item" : "Audubon Park",
+        "count" : "12241"
+      }, {
+        "item" : "Rosemont",
+        "count" : "11774"
+      } ],
+      "smallest" : "33rd St. Industrial",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : { }
+  }, {
+    "id" : 586427466,
+    "name" : "Mainstreet District",
+    "dataTypeName" : "text",
+    "description" : "Mainstreet District",
+    "fieldName" : "mainstreet_district",
+    "position" : 37,
+    "renderTypeName" : "text",
+    "tableColumnId" : 150294796,
+    "cachedContents" : {
+      "non_null" : "129176",
+      "largest" : "West Lakes",
+      "null" : "951781",
+      "top" : [ {
+        "item" : "City District",
+        "count" : "21988"
+      }, {
+        "item" : "SoDo",
+        "count" : "21311"
+      }, {
+        "item" : "Ivanhoe Village",
+        "count" : "14820"
+      }, {
+        "item" : "Gateway Orlando",
+        "count" : "13643"
+      }, {
+        "item" : "Mills 50",
+        "count" : "10519"
+      }, {
+        "item" : "West Lakes",
+        "count" : "10001"
+      }, {
+        "item" : "Thornton Park District",
+        "count" : "9144"
+      }, {
+        "item" : "Parramore",
+        "count" : "9093"
+      }, {
+        "item" : "The Milk District",
+        "count" : "9072"
+      }, {
+        "item" : "College Park",
+        "count" : "5066"
+      }, {
+        "item" : "Curry Ford West",
+        "count" : "3556"
+      }, {
+        "item" : "Audubon Park Garden District",
+        "count" : "866"
+      }, {
+        "item" : "Church Street Parramore Zone 2",
+        "count" : "97"
+      } ],
+      "smallest" : "Audubon Park Garden District",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : { }
+  }, {
+    "id" : 586427471,
+    "name" : "Commissioner District",
+    "dataTypeName" : "text",
+    "description" : "Commissioner District",
+    "fieldName" : "commissioner_district",
+    "position" : 38,
+    "renderTypeName" : "text",
+    "tableColumnId" : 150307696,
+    "cachedContents" : {
+      "non_null" : "1065591",
+      "largest" : "6",
+      "null" : "15366",
+      "top" : [ {
+        "item" : "1",
+        "count" : "235584"
+      }, {
+        "item" : "3",
+        "count" : "199036"
+      }, {
+        "item" : "4",
+        "count" : "196060"
+      }, {
+        "item" : "6",
+        "count" : "131859"
+      }, {
+        "item" : "5",
+        "count" : "107268"
+      }, {
+        "item" : "2",
+        "count" : "106833"
+      }, {
+        "item" : " ",
+        "count" : "88951"
+      } ],
+      "smallest" : " ",
+      "count" : "1080957",
+      "cardinality" : "1080957"
+    },
+    "format" : { }
+  }, {
+    "id" : 586427468,
+    "name" : "Orlando Main Street Program Area",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : ":@computed_region_u8wz_9eai",
+    "position" : 39,
+    "renderTypeName" : "number",
+    "tableColumnId" : 80956573,
+    "computationStrategy" : {
+      "source_columns" : [ "geocoded_column" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_u8wz-9eai",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 586427469,
+    "name" : "Orlando Commissioner Districts",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : ":@computed_region_bgqw_styj",
+    "position" : 40,
+    "renderTypeName" : "number",
+    "tableColumnId" : 80956574,
+    "computationStrategy" : {
+      "source_columns" : [ "geocoded_column" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_bgqw-styj",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 586427470,
+    "name" : "Orlando Neighborhoods",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : ":@computed_region_gsfg_ku74",
+    "position" : 41,
+    "renderTypeName" : "number",
+    "tableColumnId" : 80956575,
+    "computationStrategy" : {
+      "source_columns" : [ "geocoded_column" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_gsfg-ku74",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "rowIdentifier" : 586427431,
+    "rowLabel" : "Permit Application",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "d9ew-bff4",
+    "displayName" : "CoO OD Integration",
+    "profileImageUrlLarge" : "/api/users/d9ew-bff4/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/d9ew-bff4/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/d9ew-bff4/profile_images/TINY",
+    "screenName" : "CoO OD Integration",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "d9ew-bff4",
+    "displayName" : "CoO OD Integration",
+    "profileImageUrlLarge" : "/api/users/d9ew-bff4/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/d9ew-bff4/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/d9ew-bff4/profile_images/TINY",
+    "screenName" : "CoO OD Integration",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "permit", "applications" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}
